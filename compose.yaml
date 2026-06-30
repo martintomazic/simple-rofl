@@ -1,0 +1,8 @@
+services:
+  mycontainer:
+    build: .
+    image: "docker.io/martintomazic/simple-rofl:latest"      # Always provide FQDN image names!
+    platform: linux/amd64
+    volumes:
+      - /run/rofl-appd.sock:/run/rofl-appd.sock # appd REST API.
+
