@@ -34,23 +34,16 @@ deployments:
           min_tcb_evaluation_data_number: 18
           tdx: {}
       enclaves:
-        - id: QVDQzB23He99MTvWFkKvHSH/atKvrKav2wE6Ar1JbeMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
-        - id: oxyAcHcGcluPOOG0vmXoRCFd8+MILDpg8A7sXwRKwYkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: c984BCpThoYY57oG/SJTVKqh3H5gN3dXMFcv6GUvQt4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: iK47e2cs04nPxGkr9XYkvqM5nNM4s7NmwBOjCPwC0G4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
       endorsements:
         - any: {}
       fees: endorsing_node
       max_expiration: 3
-    metadata:
-      env.PUBLIC_VAR: this is my public var
-    secrets:
-      - name: SECRET_VAR
-        value: pGJwa1gghcvALty5APzO8dmUjUs6TYORWf+IL8a4LJCKytIUkTJkbmFtZVgaxzPYDAxm2ApIZ0Vx2ULS4vgJqm2jKiCGXEllbm9uY2VPXss+lajJUD7oj8owtroVZXZhbHVlVrSVFqggU/fqItcag7RT/4VIM2n2gGI=
-      - name: mysecret
-        value: pGJwa1gg1N04J4e+ZYD51XiM7O+aZVwYbE5fPLmQIDYWGsOsD25kbmFtZVgY0XctFCD3D/5VbH8jPisUkPrc3seoYsqhZW5vbmNlT/R2WK0+6maMjJZ7ugLKDmV2YWx1ZVgdXFFsRw3VWc9sHgei9IhTezFtCbbXbgMcvBI2c9s=
     machines:
       default:
         provider: oasis1qp2ens0hsp7gh23wajxa4hpetkdek3swyyulyrmz
         offer: playground_short
-        id: "0000000000000641"
+        id: "0000000000000645"
 tooling:
   version: 0.19.0
