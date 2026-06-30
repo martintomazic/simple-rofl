@@ -1,0 +1,17 @@
+services:
+  mycontainer:
+    build: .
+    image: "docker.io/martintomazic/simple-rofl:latest"      # Always provide FQDN image names!
+    platform: linux/amd64
+    volumes:
+      - /run/rofl-appd.sock:/run/rofl-appd.sock # appd REST API.
+    environment:
+      - PUBLIC_VAR=${PUBLIC_VAR}              # See `oasis rofl secret` command.
+      - SECRET_VAR=${SECRET_VAR}
+    secrets:
+      - mysecret
+
+
+secrets:
+  mysecret:
+    external: true
