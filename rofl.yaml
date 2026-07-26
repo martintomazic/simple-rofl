@@ -34,12 +34,19 @@ deployments:
           min_tcb_evaluation_data_number: 18
           tdx: {}
       enclaves:
-        - id: J2GoMeC1FzYMo6nTQqnKFNKaXgpfz6n7VwbkKrF18ecAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
-        - id: f8w1Kf0+ouQYmnC8AsqFjqdf89KgWKfF3aVzDyi1JPMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: bm5NV90rwV8yWjqZw+3ZKZsh2Gi1O/2d/EKCBn11T38AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: Twi2Ob3fQO9SX6yNddPuik8Y38EAo/7DX1Msh/+zvwkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
       endorsements:
         - any: {}
       fees: endorsing_node
       max_expiration: 3
+    metadata:
+      env.GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_URL: https://prometheus-prod-58-prod-eu-central-0.grafana.net/api/prom/push
+      env.GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_USERNAME: "3400184"
+      env.PROMETHEUS_GLOBAL_SCRAPE_INTERVAL: 15s
+    secrets:
+      - name: grafana_cloud_prometheus_remote_write_password
+        value: pGJwa1ggddAvmUSu+URXYozbIPsqZprtnXmZQ6PgJq/0f6Y/5XJkbmFtZVg+tR968MPC7e3lqhefqWn6SvZnVUNfnobuvujlaDWUlnx8SXxqgP2TN0KnQJRLV6ph2kgfgeh5hP0z//iTYZhlbm9uY2VPmwhLSEBSL6mZ2hp8X0utZXZhbHVlWLotYSLbm1A40ePtNACYQXK2DD4FqYRfamVZB6jtyZKuErRyhiWvAZupK8w+9aXjzUF0d9Py51tsTKNGSjzUCzrEbN/SiNJh3q9qT22wUS2aC2dFj7QS27baOV0bSFkA5Hpf4+qoFYSi2X3H2zznav6b5cBNUfcsxf1D4oRZnkyQSluQiKpu+OHiKmNXYvIrNFsOPpXYM7CEYHz2B/YE/LuPDovmHURqRfjxnwN8SYpzP6W3U/eK6mQXhDg=
     machines:
       default:
         provider: oasis1qp2ens0hsp7gh23wajxa4hpetkdek3swyyulyrmz
