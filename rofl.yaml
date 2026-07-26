@@ -34,8 +34,8 @@ deployments:
           min_tcb_evaluation_data_number: 18
           tdx: {}
       enclaves:
-        - id: bm5NV90rwV8yWjqZw+3ZKZsh2Gi1O/2d/EKCBn11T38AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
-        - id: Twi2Ob3fQO9SX6yNddPuik8Y38EAo/7DX1Msh/+zvwkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: TRBhMkU9XruAYEItj7xOJu7Ps4AQUQwiPbfzI+H+/N8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: g04vU2ncQh0kHmaQh1Z59RofCCADPoewKVzmU7+y55cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
       endorsements:
         - any: {}
       fees: endorsing_node
@@ -51,6 +51,6 @@ deployments:
       default:
         provider: oasis1qp2ens0hsp7gh23wajxa4hpetkdek3swyyulyrmz
         offer: playground_short
-        id: "0000000000000669"
+        id: 000000000000066b
 tooling:
   version: 0.19.1

@@ -1,38 +1,59 @@
 services:
   prometheus:
-    image: "docker.io/prom/prometheus:v3.5.0"
+    image: "docker.io/prom/prometheus:latest"
     platform: linux/amd64
+    # TODO: Re-eval host vs bridge newtorking. For connect networking metrics
+    # we need host networking. Bridge networking would be cleaner though.
+    network_mode: host
     restart: unless-stopped
+    entrypoint: ["/bin/sh", "-c"]
     command:
-      - --agent
-      - --config.file=/etc/prometheus/prometheus.yml
-      - --storage.agent.path=/prometheus
-    configs:
-      - source: prometheus_config
-        target: /etc/prometheus/prometheus.yml
+      - |
+        set -eu
+
+        # Podman does not implement to-level inline config, so heredoc works around it.
+        cat > /etc/prometheus/prometheus.yml << 'EOF'
+        global:
+          scrape_interval: "${PROMETHEUS_GLOBAL_SCRAPE_INTERVAL:-15s}"
+          external_labels:
+            origin_prometheus: rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57
+
+        scrape_configs:
+          - job_name: prometheus
+            static_configs:
+              - targets: ["127.0.0.1:9090"]
+
+          - job_name: node
+            static_configs:
+              - targets: ["127.0.0.1:9100"]
+
+        remote_write:
+          - url: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_URL}"
+            basic_auth:
+              username: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_USERNAME}"
+              password_file: /run/secrets/grafana_cloud_prometheus_remote_write_password
+        EOF
+
+        exec /bin/prometheus \
+          --agent \
+          --web.listen-address=127.0.0.1:9090 \
+          --config.file=/etc/prometheus/prometheus.yml \
+          --storage.agent.path=/prometheus
     secrets:
       - grafana_cloud_prometheus_remote_write_password
     volumes:
       - prometheus-data:/prometheus
 
-configs:
-  prometheus_config:
-    content: |
-      global:
-        scrape_interval: "${PROMETHEUS_GLOBAL_SCRAPE_INTERVAL:-15s}"
-        external_labels:
-          origin_prometheus: rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57
-
-      scrape_configs:
-        - job_name: prometheus
-          static_configs:
-            - targets: ["localhost:9090"]
-
-      remote_write:
-        - url: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_URL}"
-          basic_auth:
-            username: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_USERNAME}"
-            password_file: /run/secrets/grafana_cloud_prometheus_remote_write_password
+  node-exporter:
+    image: "docker.io/prom/node-exporter:latest"
+    platform: linux/amd64
+    network_mode: host
+    restart: unless-stopped
+    command:
+      - --web.listen-address=127.0.0.1:9100
+    pid: host
+    volumes:
+      - /storage/:/storage:ro,rslave
 
 secrets:
   grafana_cloud_prometheus_remote_write_password:
