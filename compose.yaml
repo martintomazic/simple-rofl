@@ -50,10 +50,11 @@ services:
     network_mode: host
     restart: unless-stopped
     command:
+      - '--path.rootfs=/host'
       - --web.listen-address=127.0.0.1:9100
     pid: host
     volumes:
-      - /storage/:/storage:ro,rslave
+      - '/:/host:ro,rslave'
 
 secrets:
   grafana_cloud_prometheus_remote_write_password:
