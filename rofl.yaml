@@ -34,23 +34,26 @@ deployments:
           min_tcb_evaluation_data_number: 18
           tdx: {}
       enclaves:
-        - id: TRBhMkU9XruAYEItj7xOJu7Ps4AQUQwiPbfzI+H+/N8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
-        - id: g04vU2ncQh0kHmaQh1Z59RofCCADPoewKVzmU7+y55cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: jClWZp+LceADW5CNlpE2VBTLnggTdQwNj7tqpBEElvEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+        - id: 9xSxpaJtLrGPCAUjW7ECI7P7qaCmCzQCxx0Jx3WNBbMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
       endorsements:
         - any: {}
       fees: endorsing_node
       max_expiration: 3
     metadata:
-      env.GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_URL: https://prometheus-prod-58-prod-eu-central-0.grafana.net/api/prom/push
-      env.GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_USERNAME: "3400184"
-      env.PROMETHEUS_GLOBAL_SCRAPE_INTERVAL: 15s
+      env.ENABLE_METRICS: "true"
+      env.PROMETHEUS_AGENT_RETENTION_MAX_TIME: 1h
+      env.PROMETHEUS_REMOTE_WRITE_SAMPLE_AGE_LIMIT: 30m
+      env.PROMETHEUS_REMOTE_WRITE_URL: https://prometheus-prod-58-prod-eu-central-0.grafana.net/api/prom/push
+      env.PROMETHEUS_REMOTE_WRITE_USERNAME: "3400184"
+      env.PROMETHEUS_SCRAPE_INTERVAL: 60s
     secrets:
-      - name: grafana_cloud_prometheus_remote_write_password
-        value: pGJwa1ggddAvmUSu+URXYozbIPsqZprtnXmZQ6PgJq/0f6Y/5XJkbmFtZVg+tR968MPC7e3lqhefqWn6SvZnVUNfnobuvujlaDWUlnx8SXxqgP2TN0KnQJRLV6ph2kgfgeh5hP0z//iTYZhlbm9uY2VPmwhLSEBSL6mZ2hp8X0utZXZhbHVlWLotYSLbm1A40ePtNACYQXK2DD4FqYRfamVZB6jtyZKuErRyhiWvAZupK8w+9aXjzUF0d9Py51tsTKNGSjzUCzrEbN/SiNJh3q9qT22wUS2aC2dFj7QS27baOV0bSFkA5Hpf4+qoFYSi2X3H2zznav6b5cBNUfcsxf1D4oRZnkyQSluQiKpu+OHiKmNXYvIrNFsOPpXYM7CEYHz2B/YE/LuPDovmHURqRfjxnwN8SYpzP6W3U/eK6mQXhDg=
+      - name: prometheus_remote_write_password
+        value: pGJwa1ggg4ZVT7ne5c4WXI8+OD0TQwQVkmnc50AwxBswAzktJHVkbmFtZVgwtsnqj6iZwLPsMjKxww5QFP9VzdbSKptdBafj39Dmzfjf6PGTbUT4eNEPuN2NoTkXZW5vbmNlTwBeSK83tlCz5o3ZSTYusWV2YWx1ZVjFgOh3WEkcFvVE9Ae24pZKK/UX51lF6CA2QaaxIDBByTQ3liz8ufkj+fXIZdSrSwbBA1UmEVRy5qBotws6USoBHGuKuxVRgPM4u2etTMwBWW8KHpzN4t4yOlPHHJHS5OlEa+qzaDmmcJGFklV4qTfpyKCB8aKCH9/M3I5g2DlNkYSI5avO8BVVMOfd2h2gIO/qJNqqEBtytm0KSZzxhaP3L89fJZCS/G3Bf97S/14nXSF0c+6yb90DYsuPskzZjPOrjIwl75Y=
     machines:
       default:
         provider: oasis1qp2ens0hsp7gh23wajxa4hpetkdek3swyyulyrmz
         offer: playground_short
-        id: 000000000000066b
+        id: 000000000000067b
 tooling:
   version: 0.19.1

@@ -5,16 +5,21 @@ services:
     networks:
       - monitoring-egress
       - monitoring-internal
-    restart: unless-stopped
+    restart: on-failure
     entrypoint: ["/bin/sh", "-c"]
     command:
       - |
         set -eu
 
+        if [ "${ENABLE_METRICS:-false}" != "true" ]; then
+          echo "ENABLE_METRICS is not true; monitoring disabled." >&2
+          exit 0
+        fi
+
         # Podman does not implement to-level inline config, so heredoc works around it.
         cat > /etc/prometheus/prometheus.yml << 'EOF'
         global:
-          scrape_interval: "${PROMETHEUS_GLOBAL_SCRAPE_INTERVAL:-15s}"
+          scrape_interval: "${PROMETHEUS_SCRAPE_INTERVAL:-15s}"
           external_labels:
             origin_prometheus: rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57
 
@@ -28,19 +33,22 @@ services:
               - targets: ["node-exporter:9100"]
 
         remote_write:
-          - url: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_URL}"
+          - url: "${PROMETHEUS_REMOTE_WRITE_URL}"
             basic_auth:
-              username: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_USERNAME}"
-              password_file: /run/secrets/grafana_cloud_prometheus_remote_write_password
+              username: "${PROMETHEUS_REMOTE_WRITE_USERNAME}"
+              password_file: /run/secrets/prometheus_remote_write_password
+            queue_config:
+              sample_age_limit: "${PROMETHEUS_REMOTE_WRITE_SAMPLE_AGE_LIMIT:-30m}"
         EOF
 
         exec /bin/prometheus \
           --agent \
           --web.listen-address=127.0.0.1:9090 \
           --config.file=/etc/prometheus/prometheus.yml \
-          --storage.agent.path=/prometheus
+          --storage.agent.path=/prometheus \
+          --storage.agent.retention.max-time="${PROMETHEUS_AGENT_RETENTION_MAX_TIME:-1h}"
     secrets:
-      - grafana_cloud_prometheus_remote_write_password
+      - prometheus_remote_write_password
     volumes:
       - prometheus-data:/prometheus
 
@@ -49,22 +57,20 @@ services:
     platform: linux/amd64
     networks:
       - monitoring-internal
-    restart: unless-stopped
+    restart: always
     command:
       - --path.procfs=/host/proc
       - --path.rootfs=/rootfs
       - --path.sysfs=/host/sys
-      - --collector.filesystem.mount-points-exclude=^/(sys|proc|dev|host|etc)($$|/)
-    pid: host
     volumes:
       - /proc:/host/proc:ro
       - /sys:/host/sys:ro
-      - /:/rootfs:ro
+      - /storage:/rootfs/storage:ro
     expose:
       - 9100
 
 secrets:
-  grafana_cloud_prometheus_remote_write_password:
+  prometheus_remote_write_password:
     external: true
 
 volumes:

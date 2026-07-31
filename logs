@@ -1,0 +1,581 @@
+Downloading compose.yaml artifact...
+  URI: compose.yaml
+{"level":"warn","module":"runtime","msg":"\u001b[2J\u001b[01;01H\u001b[=3h\u001b[2J\u001b[01;01H[    0.000000] tdx: Guest detected","ts":"2026-07-31T12:12:55.17073295Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] Linux version 6.12.41-yocto-tiny (oe-user@oe-host) (x86_64-poky-linux-gcc (GCC) 13.3.0, GNU ld (GNU Binutils) 2.42.0.20240716) #1 SMP PREEMPT Fri Aug  8 02:24:03 UTC 2025","ts":"2026-07-31T12:12:55.175795785Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] Command line: console=ttyS0 oasis.stage2.roothash=f3cc8607b116b7577efb503f1acbfce29e215e0abdc28d30fd100b32f759455c oasis.stage2.hash_offset=72585216 oasis.stage2.storage_mode=custom oasis.stage2.storage_size=1048576 oasis.stage2.storage_offset=4194304 ROFL_APP_ID=rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57 ROFL_CONSENSUS_TRUST_ROOT=pGRoYXNoeEBlMmU2YTI4YTQyMGMwYjlkNzQ0NWQ3YzkxNzg4YjY4ZWI4MDFkNzk3OGExZDYzN2M4NDY1OTA0YjNlMTVkM2UxZmhlaWdodBoB9CKuanJ1bnRpbWVfaWRYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKbR4+v2Df9sbWNoYWluX2NvbnRleHR4QDBiOTFiOGU0ZTQ0YjIwMDNhN2M1ZTIzZGRhZGI1ZTE0ZWY1MzQ1YzBlYmNiM2RkY2FlMDdmYTJmMjQ0Y2FiNzY=","ts":"2026-07-31T12:12:55.192580972Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] x86/split lock detection: #DB: warning on user-space bus_locks","ts":"2026-07-31T12:12:55.19469996Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-provided physical RAM map:","ts":"2026-07-31T12:12:55.196007567Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000080bfff] usable","ts":"2026-07-31T12:12:55.198185757Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000000080c000-0x000000000080cfff] ACPI NVS","ts":"2026-07-31T12:12:55.200360681Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000000080d000-0x000000001d672fff] usable","ts":"2026-07-31T12:12:55.202467612Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d673000-0x000000001d673fff] ACPI data","ts":"2026-07-31T12:12:55.20464766Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d674000-0x000000001d68ffff] usable","ts":"2026-07-31T12:12:55.206784522Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d690000-0x000000001d690fff] ACPI data","ts":"2026-07-31T12:12:55.208989088Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d691000-0x000000001d692fff] usable","ts":"2026-07-31T12:12:55.211122595Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d693000-0x000000001d693fff] ACPI data","ts":"2026-07-31T12:12:55.213340929Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d694000-0x000000001d698fff] reserved","ts":"2026-07-31T12:12:55.215524145Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d699000-0x000000001d6b0fff] ACPI NVS","ts":"2026-07-31T12:12:55.217678734Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d6b1000-0x000000001d73afff] reserved","ts":"2026-07-31T12:12:55.219842544Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001d73b000-0x000000001e7bafff] usable","ts":"2026-07-31T12:12:55.221947427Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001e7bb000-0x000000001e812fff] reserved","ts":"2026-07-31T12:12:55.224128725Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001e813000-0x000000001e81afff] ACPI data","ts":"2026-07-31T12:12:55.226366825Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001e81b000-0x000000001e81efff] ACPI NVS","ts":"2026-07-31T12:12:55.228549323Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001e81f000-0x000000001ff7bfff] usable","ts":"2026-07-31T12:12:55.230676459Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x000000001ff7c000-0x000000001fffffff] reserved","ts":"2026-07-31T12:12:55.2328352Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] BIOS-e820: [mem 0x00000000e0000000-0x00000000efffffff] reserved","ts":"2026-07-31T12:12:55.235034901Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] NX (Execute Disable) protection: active","ts":"2026-07-31T12:12:55.236568759Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] APIC: Static calls initialized","ts":"2026-07-31T12:12:55.23785073Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] efi: EFI v2.7 by EDK II","ts":"2026-07-31T12:12:55.239009873Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] efi: CCFinalLog=0x1d699000 ACPI=0x1e81a000 ACPI 2.0=0x1e81a014 SMBIOS=0x1e7eb000 SMBIOS 3.0=0x1d697000 MEMATTR=0x1d798018 TPMEventLog=0x1e814018","ts":"2026-07-31T12:12:55.243347156Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] [Firmware Bug]: Failed to parse event in TPM Final Events Log","ts":"2026-07-31T12:12:55.245471224Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] SMBIOS 3.0.0 present.","ts":"2026-07-31T12:12:55.246510505Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] DMI: QEMU Standard PC (Q35 + ICH9, 2009), BIOS unknown 02/02/2022","ts":"2026-07-31T12:12:55.248729151Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] DMI: Memory slots populated: 1/1","ts":"2026-07-31T12:12:55.250069944Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] Hypervisor detected: KVM","ts":"2026-07-31T12:12:55.251192985Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000000] tsc: Detected 2200.000 MHz processor","ts":"2026-07-31T12:12:55.252627134Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000017] last_pfn = 0x1ff7c max_arch_pfn = 0x400000000","ts":"2026-07-31T12:12:55.254388894Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000020] MTRR map: 0 entries (0 fixed + 0 variable; max 0), built from 0 variable MTRRs","ts":"2026-07-31T12:12:55.256960728Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000021] MTRRs set to read-only","ts":"2026-07-31T12:12:55.258107478Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000022] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT","ts":"2026-07-31T12:12:55.260259066Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000035] x2apic: enabled by BIOS, switching to x2apic ops","ts":"2026-07-31T12:12:55.262010522Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000063] software IO TLB: SWIOTLB bounce buffer size adjusted to 64MB","ts":"2026-07-31T12:12:55.264084393Z"}
+{"level":"warn","module":"runtime","msg":"[    0.000070] Using GB pages for direct mapping","ts":"2026-07-31T12:12:55.265476276Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001214] Secure boot disabled","ts":"2026-07-31T12:12:55.266506786Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001216] ACPI: Early table checksum verification disabled","ts":"2026-07-31T12:12:55.268289976Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001219] ACPI: RSDP 0x000000001E81A014 000024 (v02 BOCHS )","ts":"2026-07-31T12:12:55.270099427Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001222] ACPI: XSDT 0x000000001E8190E8 00004C (v01 BOCHS  BXPC     00000001      01000013)","ts":"2026-07-31T12:12:55.272739937Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001227] ACPI: FACP 0x000000001E815000 0000F4 (v03 BOCHS  BXPC     00000001 BXPC 00000001)","ts":"2026-07-31T12:12:55.275382705Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001231] ACPI: DSDT 0x000000001E816000 001FF9 (v01 BOCHS  BXPC     00000001 BXPC 00000001)","ts":"2026-07-31T12:12:55.278049538Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001234] ACPI: FACS 0x000000001E81D000 000040","ts":"2026-07-31T12:12:55.279483842Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001236] ACPI: CCEL 0x000000001E818000 000038 (v01 INTEL  EDK2     00000002      01000013)","ts":"2026-07-31T12:12:55.282173534Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001239] ACPI: MCFG 0x000000001E813000 00003C (v01 BOCHS  BXPC     00000001 BXPC 00000001)","ts":"2026-07-31T12:12:55.284809915Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001241] ACPI: WAET 0x000000001D673000 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)","ts":"2026-07-31T12:12:55.287473121Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001243] ACPI: APIC 0x000000001D693000 0000F6 (v03 BOCHS  BXPC     00000001 BXPC 00000001)","ts":"2026-07-31T12:12:55.290105086Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001245] ACPI: Reserving FACP table memory at [mem 0x1e815000-0x1e8150f3]","ts":"2026-07-31T12:12:55.292283659Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001246] ACPI: Reserving DSDT table memory at [mem 0x1e816000-0x1e817ff8]","ts":"2026-07-31T12:12:55.294454619Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001247] ACPI: Reserving FACS table memory at [mem 0x1e81d000-0x1e81d03f]","ts":"2026-07-31T12:12:55.296659717Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001248] ACPI: Reserving CCEL table memory at [mem 0x1e818000-0x1e818037]","ts":"2026-07-31T12:12:55.298886781Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001249] ACPI: Reserving MCFG table memory at [mem 0x1e813000-0x1e81303b]","ts":"2026-07-31T12:12:55.301078464Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001250] ACPI: Reserving WAET table memory at [mem 0x1d673000-0x1d673027]","ts":"2026-07-31T12:12:55.303247165Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001250] ACPI: Reserving APIC table memory at [mem 0x1d693000-0x1d6930f5]","ts":"2026-07-31T12:12:55.30543302Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001324] APIC: Switched APIC routing to: cluster x2apic","ts":"2026-07-31T12:12:55.307162689Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001333] Zone ranges:","ts":"2026-07-31T12:12:55.3080232Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001334]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]","ts":"2026-07-31T12:12:55.30993366Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001335]   DMA32    [mem 0x0000000001000000-0x000000001ff7bfff]","ts":"2026-07-31T12:12:55.311848618Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001337]   Normal   empty","ts":"2026-07-31T12:12:55.312761094Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001338] Movable zone start for each node","ts":"2026-07-31T12:12:55.314105615Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001338] Early memory node ranges","ts":"2026-07-31T12:12:55.315236058Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001339]   node   0: [mem 0x0000000000001000-0x000000000009ffff]","ts":"2026-07-31T12:12:55.317173939Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001340]   node   0: [mem 0x0000000000100000-0x000000000080bfff]","ts":"2026-07-31T12:12:55.319100955Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001341]   node   0: [mem 0x000000000080d000-0x000000001d672fff]","ts":"2026-07-31T12:12:55.321035357Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001342]   node   0: [mem 0x000000001d674000-0x000000001d68ffff]","ts":"2026-07-31T12:12:55.322982094Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001343]   node   0: [mem 0x000000001d691000-0x000000001d692fff]","ts":"2026-07-31T12:12:55.32494622Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001343]   node   0: [mem 0x000000001d73b000-0x000000001e7bafff]","ts":"2026-07-31T12:12:55.326884843Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001344]   node   0: [mem 0x000000001e81f000-0x000000001ff7bfff]","ts":"2026-07-31T12:12:55.328838579Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001345] Initmem setup node 0 [mem 0x0000000000001000-0x000000001ff7bfff]","ts":"2026-07-31T12:12:55.331020076Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001350] On node 0, zone DMA: 1 pages in unavailable ranges","ts":"2026-07-31T12:12:55.332836979Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001365] On node 0, zone DMA: 96 pages in unavailable ranges","ts":"2026-07-31T12:12:55.334679477Z"}
+{"level":"warn","module":"runtime","msg":"[    0.001381] On node 0, zone DMA: 1 pages in unavailable ranges","ts":"2026-07-31T12:12:55.336520992Z"}
+{"level":"warn","module":"runtime","msg":"[    0.002269] On node 0, zone DMA32: 1 pages in unavailable ranges","ts":"2026-07-31T12:12:55.338389389Z"}
+{"level":"warn","module":"runtime","msg":"[    0.002272] On node 0, zone DMA32: 1 pages in unavailable ranges","ts":"2026-07-31T12:12:55.340249827Z"}
+{"level":"warn","module":"runtime","msg":"[    0.002311] On node 0, zone DMA32: 168 pages in unavailable ranges","ts":"2026-07-31T12:12:55.342166952Z"}
+{"level":"warn","module":"runtime","msg":"[    0.002358] On node 0, zone DMA32: 100 pages in unavailable ranges","ts":"2026-07-31T12:12:55.344093776Z"}
+{"level":"warn","module":"runtime","msg":"[    0.002361] On node 0, zone DMA32: 132 pages in unavailable ranges","ts":"2026-07-31T12:12:55.345996579Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003629] ACPI: PM-Timer IO Port: 0x608","ts":"2026-07-31T12:12:55.347254439Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003663] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])","ts":"2026-07-31T12:12:55.349030045Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003800] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23","ts":"2026-07-31T12:12:55.351199672Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003803] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 high edge)","ts":"2026-07-31T12:12:55.353258624Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003806] ACPI: INT_SRC_OVR (bus 0 bus_irq 1 global_irq 1 high edge)","ts":"2026-07-31T12:12:55.355285448Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003807] ACPI: INT_SRC_OVR (bus 0 bus_irq 2 global_irq 2 high edge)","ts":"2026-07-31T12:12:55.357305363Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003808] ACPI: INT_SRC_OVR (bus 0 bus_irq 3 global_irq 3 high edge)","ts":"2026-07-31T12:12:55.359354795Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003809] ACPI: INT_SRC_OVR (bus 0 bus_irq 4 global_irq 4 high edge)","ts":"2026-07-31T12:12:55.361403493Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003810] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high edge)","ts":"2026-07-31T12:12:55.363470816Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003811] ACPI: INT_SRC_OVR (bus 0 bus_irq 6 global_irq 6 high edge)","ts":"2026-07-31T12:12:55.365488974Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003812] ACPI: INT_SRC_OVR (bus 0 bus_irq 7 global_irq 7 high edge)","ts":"2026-07-31T12:12:55.36751234Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003812] ACPI: INT_SRC_OVR (bus 0 bus_irq 8 global_irq 8 high edge)","ts":"2026-07-31T12:12:55.369543276Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003813] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high edge)","ts":"2026-07-31T12:12:55.371584095Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003815] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high edge)","ts":"2026-07-31T12:12:55.373649516Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003816] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high edge)","ts":"2026-07-31T12:12:55.375732143Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003817] ACPI: INT_SRC_OVR (bus 0 bus_irq 12 global_irq 12 high edge)","ts":"2026-07-31T12:12:55.377834551Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003818] ACPI: INT_SRC_OVR (bus 0 bus_irq 13 global_irq 13 high edge)","ts":"2026-07-31T12:12:55.379911346Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003819] ACPI: INT_SRC_OVR (bus 0 bus_irq 14 global_irq 14 high edge)","ts":"2026-07-31T12:12:55.381989756Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003819] ACPI: INT_SRC_OVR (bus 0 bus_irq 15 global_irq 15 high edge)","ts":"2026-07-31T12:12:55.384068017Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003823] APIC: wakeup_secondary_cpu_64() replaced with acpi_wakeup_cpu()","ts":"2026-07-31T12:12:55.386235304Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003828] ACPI: Using ACPI (MADT) for SMP configuration information","ts":"2026-07-31T12:12:55.388291075Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003829] TSC deadline timer available","ts":"2026-07-31T12:12:55.389517412Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003833] CPU topo: Max. logical packages:   1","ts":"2026-07-31T12:12:55.390989699Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003834] CPU topo: Max. logical dies:       1","ts":"2026-07-31T12:12:55.39243693Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003834] CPU topo: Max. dies per package:   1","ts":"2026-07-31T12:12:55.393873244Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003838] CPU topo: Max. threads per core:   1","ts":"2026-07-31T12:12:55.395315228Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003839] CPU topo: Num. cores per package:     1","ts":"2026-07-31T12:12:55.396863562Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003840] CPU topo: Num. threads per package:   1","ts":"2026-07-31T12:12:55.39840643Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003840] CPU topo: Allowing 1 present CPUs plus 0 hotplug CPUs","ts":"2026-07-31T12:12:55.400364875Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003952] [mem 0x20000000-0xdfffffff] available for PCI devices","ts":"2026-07-31T12:12:55.402276384Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003954] Booting paravirtualized kernel on KVM","ts":"2026-07-31T12:12:55.403738406Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003956] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns","ts":"2026-07-31T12:12:55.406998926Z"}
+{"level":"warn","module":"runtime","msg":"[    0.003962] setup_percpu: NR_CPUS:64 nr_cpumask_bits:1 nr_cpu_ids:1 nr_node_ids:1","ts":"2026-07-31T12:12:55.409324436Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004208] percpu: Embedded 49 pages/cpu s160152 r8192 d32360 u2097152","ts":"2026-07-31T12:12:55.411367417Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004245] Kernel command line: console=ttyS0 oasis.stage2.roothash=f3cc8607b116b7577efb503f1acbfce29e215e0abdc28d30fd100b32f759455c oasis.stage2.hash_offset=72585216 oasis.stage2.storage_mode=custom oasis.stage2.storage_size=1048576 oasis.stage2.storage_offset=4194304 ROFL_APP_ID=rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57 ROFL_CONSENSUS_TRUST_ROOT=pGRoYXNoeEBlMmU2YTI4YTQyMGMwYjlkNzQ0NWQ3YzkxNzg4YjY4ZWI4MDFkNzk3OGExZDYzN2M4NDY1OTA0YjNlMTVkM2UxZmhlaWdodBoB9CKuanJ1bnRpbWVfaWRYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKbR4+v2Df9sbWNoYWluX2NvbnRleHR4QDBiOTFiOGU0ZTQ0YjIwMDNhN2M1ZTIzZGRhZGI1ZTE0ZWY1MzQ1YzBlYmNiM2RkY2FlMDdmYTJmMjQ0Y2FiNzY=","ts":"2026-07-31T12:12:55.42843457Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004334] Unknown kernel command line parameters \"ROFL_APP_ID=rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57 ROFL_CONSENSUS_TRUST_ROOT=pGRoYXNoeEBlMmU2YTI4YTQyMGMwYjlkNzQ0NWQ3YzkxNzg4YjY4ZWI4MDFkNzk3OGExZDYzN2M4NDY1OTA0YjNlMTVkM2UxZmhlaWdodBoB9CKuanJ1bnRpbWVfaWRYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKbR4+v2Df9sbWNoYWluX2NvbnRleHR4QDBiOTFiOGU0ZTQ0YjIwMDNhN2M1ZTIzZGRhZGI1ZTE0ZWY1MzQ1YzBlYmNiM2RkY2FlMDdmYTJmMjQ0Y2FiNzY=\", will be passed to user space.","ts":"2026-07-31T12:12:55.440470381Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004348] random: crng init done","ts":"2026-07-31T12:12:55.441534502Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004427] Dentry cache hash table entries: 65536 (order: 7, 524288 bytes, linear)","ts":"2026-07-31T12:12:55.443883214Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004467] Inode-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)","ts":"2026-07-31T12:12:55.446250016Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004492] Built 1 zonelists, mobility grouping on.  Total pages: 130572","ts":"2026-07-31T12:12:55.448388896Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004494] mem auto-init: stack:all(zero), heap alloc:off, heap free:off","ts":"2026-07-31T12:12:55.450484147Z"}
+{"level":"warn","module":"runtime","msg":"[    0.004498] software IO TLB: area num 1.","ts":"2026-07-31T12:12:55.451708759Z"}
+{"level":"warn","module":"runtime","msg":"[    0.023938] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1","ts":"2026-07-31T12:12:55.453736683Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024007] rcu: Preemptible hierarchical RCU implementation.","ts":"2026-07-31T12:12:55.455518378Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024008] rcu: \tRCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=1.","ts":"2026-07-31T12:12:55.457592977Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024010] \tTrampoline variant of Tasks RCU enabled.","ts":"2026-07-31T12:12:55.459175354Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024010] \tTracing variant of Tasks RCU enabled.","ts":"2026-07-31T12:12:55.460665566Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024011] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.","ts":"2026-07-31T12:12:55.46303411Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024012] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1","ts":"2026-07-31T12:12:55.465117504Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024020] RCU Tasks: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.","ts":"2026-07-31T12:12:55.467799521Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024022] RCU Tasks Trace: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1.","ts":"2026-07-31T12:12:55.470649229Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024024] NR_IRQS: 4352, nr_irqs: 256, preallocated irqs: 16","ts":"2026-07-31T12:12:55.472455433Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024381] rcu: srcu_init: Setting srcu_struct sizes based on contention.","ts":"2026-07-31T12:12:55.47463945Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024765] Console: colour dummy device 80x25","ts":"2026-07-31T12:12:55.476035729Z"}
+{"level":"warn","module":"runtime","msg":"[    0.024886] printk: legacy console [ttyS0] enabled","ts":"2026-07-31T12:12:55.477545845Z"}
+{"level":"warn","module":"runtime","msg":"[    0.333041] ACPI: Core revision 20240827","ts":"2026-07-31T12:12:55.478780218Z"}
+{"level":"warn","module":"runtime","msg":"[    0.334307] ACPI BIOS Warning (bug): Incorrect checksum in table [APIC] - 0x51, should be 0xFFFFFFB1 (20240827/utcksum-58)","ts":"2026-07-31T12:12:55.482236161Z"}
+{"level":"warn","module":"runtime","msg":"[    0.337813] APIC: Switch to symmetric I/O mode setup","ts":"2026-07-31T12:12:55.483938431Z"}
+{"level":"warn","module":"runtime","msg":"[    0.343181] APIC: Switched APIC routing to: physical x2apic","ts":"2026-07-31T12:12:55.489505201Z"}
+{"level":"warn","module":"runtime","msg":"[    0.352757] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1","ts":"2026-07-31T12:12:55.499197739Z"}
+{"level":"warn","module":"runtime","msg":"[    0.355077] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x1fb633008a4, max_idle_ns: 440795292230 ns","ts":"2026-07-31T12:12:55.502937653Z"}
+{"level":"warn","module":"runtime","msg":"[    0.358440] Calibrating delay loop (skipped), value calculated using timer frequency.. 4400.00 BogoMIPS (lpj=2200000)","ts":"2026-07-31T12:12:55.506325072Z"}
+{"level":"warn","module":"runtime","msg":"[    0.359659] x86/cpu: User Mode Instruction Prevention (UMIP) activated","ts":"2026-07-31T12:12:55.508656489Z"}
+{"level":"warn","module":"runtime","msg":"[    0.360928] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0","ts":"2026-07-31T12:12:55.510843535Z"}
+{"level":"warn","module":"runtime","msg":"[    0.361440] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0","ts":"2026-07-31T12:12:55.512737253Z"}
+{"level":"warn","module":"runtime","msg":"[    0.362442] process: using TDX aware idle routine","ts":"2026-07-31T12:12:55.514238569Z"}
+{"level":"warn","module":"runtime","msg":"[    0.363444] Spectre V1 : Vulnerable: __user pointer sanitization and usercopy barriers only; no swapgs barriers","ts":"2026-07-31T12:12:55.517431341Z"}
+{"level":"warn","module":"runtime","msg":"[    0.364443] Spectre V2 : User space: Vulnerable","ts":"2026-07-31T12:12:55.518863813Z"}
+{"level":"warn","module":"runtime","msg":"[    0.365442] Speculative Store Bypass: Vulnerable","ts":"2026-07-31T12:12:55.524024678Z"}
+{"level":"warn","module":"runtime","msg":"[    0.366509] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'","ts":"2026-07-31T12:12:55.533288634Z"}
+{"level":"warn","module":"runtime","msg":"[    0.367445] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'","ts":"2026-07-31T12:12:55.540920892Z"}
+{"level":"warn","module":"runtime","msg":"[    0.368444] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'","ts":"2026-07-31T12:12:55.548581432Z"}
+{"level":"warn","module":"runtime","msg":"[    0.369446] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256","ts":"2026-07-31T12:12:55.555905131Z"}
+{"level":"warn","module":"runtime","msg":"[    0.370444] x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'compacted' format.","ts":"2026-07-31T12:12:55.566855416Z"}
+{"level":"warn","module":"runtime","msg":"[    0.416968] Freeing SMP alternatives memory: 28K","ts":"2026-07-31T12:12:55.615586541Z"}
+{"level":"warn","module":"runtime","msg":"[    0.426442] Memory Encryption Features active: Intel TDX","ts":"2026-07-31T12:12:55.829443036Z"}
+{"level":"warn","module":"runtime","msg":"[    0.427441] pid_max: default: 32768 minimum: 301","ts":"2026-07-31T12:12:55.830904051Z"}
+{"level":"warn","module":"runtime","msg":"[    0.430557] Mount-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)","ts":"2026-07-31T12:12:55.834736898Z"}
+{"level":"warn","module":"runtime","msg":"[    0.431443] Mountpoint-cache hash table entries: 1024 (order: 1, 8192 bytes, linear)","ts":"2026-07-31T12:12:55.837167648Z"}
+{"level":"warn","module":"runtime","msg":"[    0.433606] smpboot: CPU0: Intel 06/af (family: 0x6, model: 0xaf, stepping: 0x3)","ts":"2026-07-31T12:12:55.839795366Z"}
+{"level":"warn","module":"runtime","msg":"[    0.434600] Performance Events: unsupported p6 CPU model 175 no PMU driver, software events only.","ts":"2026-07-31T12:12:55.842741325Z"}
+{"level":"warn","module":"runtime","msg":"[    0.435464] signal: max sigframe size: 1776","ts":"2026-07-31T12:12:55.844085212Z"}
+{"level":"warn","module":"runtime","msg":"[    0.436439] rcu: Hierarchical SRCU implementation.","ts":"2026-07-31T12:12:55.845626111Z"}
+{"level":"warn","module":"runtime","msg":"[    0.436452] rcu: \tMax phase no-delay instances is 400.","ts":"2026-07-31T12:12:55.847280022Z"}
+{"level":"warn","module":"runtime","msg":"[    0.437520] smp: Bringing up secondary CPUs ...","ts":"2026-07-31T12:12:55.84878093Z"}
+{"level":"warn","module":"runtime","msg":"[    0.438459] smpboot: Parallel CPU startup disabled by the platform","ts":"2026-07-31T12:12:55.850731762Z"}
+{"level":"warn","module":"runtime","msg":"[    0.439455] smp: Brought up 1 node, 1 CPU","ts":"2026-07-31T12:12:55.852013017Z"}
+{"level":"warn","module":"runtime","msg":"[    0.440439] smpboot: Total of 1 processors activated (4400.00 BogoMIPS)","ts":"2026-07-31T12:12:55.854064491Z"}
+{"level":"warn","module":"runtime","msg":"[    0.440470] Memory: 405420K/522288K available (12288K kernel code, 977K rwdata, 4316K rodata, 17284K init, 2104K bss, 115064K reserved, 0K cma-reserved)","ts":"2026-07-31T12:12:55.858248413Z"}
+{"level":"warn","module":"runtime","msg":"[    0.441522] devtmpfs: initialized","ts":"2026-07-31T12:12:55.859412208Z"}
+{"level":"warn","module":"runtime","msg":"[    0.442439] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns","ts":"2026-07-31T12:12:55.862697101Z"}
+{"level":"warn","module":"runtime","msg":"[    0.442457] futex hash table entries: 256 (order: 2, 16384 bytes, linear)","ts":"2026-07-31T12:12:55.864843472Z"}
+{"level":"warn","module":"runtime","msg":"[    0.443468] pinctrl core: initialized pinctrl subsystem","ts":"2026-07-31T12:12:55.866503842Z"}
+{"level":"warn","module":"runtime","msg":"[    0.444501] NET: Registered PF_NETLINK/PF_ROUTE protocol family","ts":"2026-07-31T12:12:55.868422686Z"}
+{"level":"warn","module":"runtime","msg":"[    0.445596] thermal_sys: Registered thermal governor 'step_wise'","ts":"2026-07-31T12:12:55.870460957Z"}
+{"level":"warn","module":"runtime","msg":"[    0.445604] cpuidle: using governor menu","ts":"2026-07-31T12:12:55.871695001Z"}
+{"level":"warn","module":"runtime","msg":"[    0.447439] PCI: Using configuration type 1 for base access","ts":"2026-07-31T12:12:55.873619939Z"}
+{"level":"warn","module":"runtime","msg":"[    0.447623] cryptd: max_cpu_qlen set to 1000","ts":"2026-07-31T12:12:55.875186694Z"}
+{"level":"warn","module":"runtime","msg":"[    0.448529] ACPI: Added _OSI(Module Device)","ts":"2026-07-31T12:12:55.876574095Z"}
+{"level":"warn","module":"runtime","msg":"[    0.449439] ACPI: Added _OSI(Processor Device)","ts":"2026-07-31T12:12:55.877981155Z"}
+{"level":"warn","module":"runtime","msg":"[    0.449452] ACPI: Added _OSI(Processor Aggregator Device)","ts":"2026-07-31T12:12:55.879700735Z"}
+{"level":"warn","module":"runtime","msg":"[    0.451055] ACPI: 1 ACPI AML tables successfully acquired and loaded","ts":"2026-07-31T12:12:55.882293616Z"}
+{"level":"warn","module":"runtime","msg":"[    0.452439] ACPI: Interpreter enabled","ts":"2026-07-31T12:12:55.884678939Z"}
+{"level":"warn","module":"runtime","msg":"[    0.452457] ACPI: PM: (supports S0 S5)","ts":"2026-07-31T12:12:55.885884158Z"}
+{"level":"warn","module":"runtime","msg":"[    0.453439] ACPI: Using IOAPIC for interrupt routing","ts":"2026-07-31T12:12:55.887426759Z"}
+{"level":"warn","module":"runtime","msg":"[    0.453469] PCI: Using host bridge windows from ACPI; if necessary, use \"pci=nocrs\" and report a bug","ts":"2026-07-31T12:12:55.890229634Z"}
+{"level":"warn","module":"runtime","msg":"[    0.454452] PCI: Using E820 reservations for host bridge windows","ts":"2026-07-31T12:12:55.892130281Z"}
+{"level":"warn","module":"runtime","msg":"[    0.455544] ACPI: Enabled 2 GPEs in block 00 to 3F","ts":"2026-07-31T12:12:55.893791727Z"}
+{"level":"warn","module":"runtime","msg":"[    0.457960] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])","ts":"2026-07-31T12:12:55.897818895Z"}
+{"level":"warn","module":"runtime","msg":"[    0.458456] acpi PNP0A08:00: _OSC: OS supports [ASPM ClockPM Segments MSI HPX-Type3]","ts":"2026-07-31T12:12:55.900220584Z"}
+{"level":"warn","module":"runtime","msg":"[    0.459452] acpi PNP0A08:00: _OSC: not requesting OS control; OS requires [ExtendedConfig ASPM ClockPM MSI]","ts":"2026-07-31T12:12:55.90321013Z"}
+{"level":"warn","module":"runtime","msg":"[    0.460516] PCI host bridge to bus 0000:00","ts":"2026-07-31T12:12:55.904562592Z"}
+{"level":"warn","module":"runtime","msg":"[    0.461439] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]","ts":"2026-07-31T12:12:55.906649437Z"}
+{"level":"warn","module":"runtime","msg":"[    0.461452] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]","ts":"2026-07-31T12:12:55.908750837Z"}
+{"level":"warn","module":"runtime","msg":"[    0.462451] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]","ts":"2026-07-31T12:12:55.911101184Z"}
+{"level":"warn","module":"runtime","msg":"[    0.463451] pci_bus 0000:00: root bus resource [mem 0x20000000-0xdfffffff window]","ts":"2026-07-31T12:12:55.913445424Z"}
+{"level":"warn","module":"runtime","msg":"[    0.464451] pci_bus 0000:00: root bus resource [mem 0xf0000000-0xfebfffff window]","ts":"2026-07-31T12:12:55.915750801Z"}
+{"level":"warn","module":"runtime","msg":"[    0.465451] pci_bus 0000:00: root bus resource [mem 0x380000000000-0x3807ffffffff window]","ts":"2026-07-31T12:12:55.91828918Z"}
+{"level":"warn","module":"runtime","msg":"[    0.466451] pci_bus 0000:00: root bus resource [bus 00-ff]","ts":"2026-07-31T12:12:55.919986807Z"}
+{"level":"warn","module":"runtime","msg":"[    0.467564] pci 0000:00:00.0: [8086:29c0] type 00 class 0x060000 conventional PCI endpoint","ts":"2026-07-31T12:12:55.922633463Z"}
+{"level":"warn","module":"runtime","msg":"[    0.469548] pci 0000:00:01.0: [1af4:1043] type 00 class 0x078000 conventional PCI endpoint","ts":"2026-07-31T12:12:55.926814316Z"}
+{"level":"warn","module":"runtime","msg":"[    0.471439] pci 0000:00:01.0: BAR 1 [mem 0x80004000-0x80004fff]","ts":"2026-07-31T12:12:55.929998068Z"}
+{"level":"warn","module":"runtime","msg":"[    0.472730] pci 0000:00:01.0: BAR 4 [mem 0x380000000000-0x380000003fff 64bit pref]","ts":"2026-07-31T12:12:55.934138762Z"}
+{"level":"warn","module":"runtime","msg":"[    0.475439] pci 0000:00:02.0: [1af4:1053] type 00 class 0x078000 conventional PCI endpoint","ts":"2026-07-31T12:12:55.940231431Z"}
+{"level":"warn","module":"runtime","msg":"[    0.476386] pci 0000:00:02.0: BAR 1 [mem 0x80003000-0x80003fff]","ts":"2026-07-31T12:12:55.943026165Z"}
+{"level":"warn","module":"runtime","msg":"[    0.477439] pci 0000:00:02.0: BAR 4 [mem 0x380000004000-0x380000007fff 64bit pref]","ts":"2026-07-31T12:12:55.946768724Z"}
+{"level":"warn","module":"runtime","msg":"[    0.479776] pci 0000:00:03.0: [1af4:1042] type 00 class 0x010000 conventional PCI endpoint","ts":"2026-07-31T12:12:55.952666851Z"}
+{"level":"warn","module":"runtime","msg":"[    0.481324] pci 0000:00:03.0: BAR 1 [mem 0x80002000-0x80002fff]","ts":"2026-07-31T12:12:55.955410654Z"}
+{"level":"warn","module":"runtime","msg":"[    0.482439] pci 0000:00:03.0: BAR 4 [mem 0x380000008000-0x38000000bfff 64bit pref]","ts":"2026-07-31T12:12:55.958902535Z"}
+{"level":"warn","module":"runtime","msg":"[    0.484737] pci 0000:00:04.0: [1af4:1041] type 00 class 0x020000 conventional PCI endpoint","ts":"2026-07-31T12:12:55.964758959Z"}
+{"level":"warn","module":"runtime","msg":"[    0.486326] pci 0000:00:04.0: BAR 1 [mem 0x80001000-0x80001fff]","ts":"2026-07-31T12:12:55.967483075Z"}
+{"level":"warn","module":"runtime","msg":"[    0.487439] pci 0000:00:04.0: BAR 4 [mem 0x38000000c000-0x38000000ffff 64bit pref]","ts":"2026-07-31T12:12:55.971749693Z"}
+{"level":"warn","module":"runtime","msg":"[    0.487845] pci 0000:00:04.0: ROM [mem 0x00000000-0x0007ffff pref]","ts":"2026-07-31T12:12:55.974090792Z"}
+{"level":"warn","module":"runtime","msg":"[    0.490270] pci 0000:00:1f.0: [8086:2918] type 00 class 0x060100 conventional PCI endpoint","ts":"2026-07-31T12:12:55.978998918Z"}
+{"level":"warn","module":"runtime","msg":"[    0.491439] pci 0000:00:1f.0: quirk: [io  0x0600-0x067f] claimed by ICH6 ACPI/GPIO/TCO","ts":"2026-07-31T12:12:55.982861043Z"}
+{"level":"warn","module":"runtime","msg":"[    0.492143] pci 0000:00:1f.2: [8086:2922] type 00 class 0x010601 conventional PCI endpoint","ts":"2026-07-31T12:12:55.986118236Z"}
+{"level":"warn","module":"runtime","msg":"[    0.493960] pci 0000:00:1f.2: BAR 4 [io  0x6040-0x605f]","ts":"2026-07-31T12:12:55.989781771Z"}
+{"level":"warn","module":"runtime","msg":"[    0.495133] pci 0000:00:1f.2: BAR 5 [mem 0x80000000-0x80000fff]","ts":"2026-07-31T12:12:55.993367335Z"}
+{"level":"warn","module":"runtime","msg":"[    0.496439] pci 0000:00:1f.3: [8086:2930] type 00 class 0x0c0500 conventional PCI endpoint","ts":"2026-07-31T12:12:55.997422248Z"}
+{"level":"warn","module":"runtime","msg":"[    0.497452] pci 0000:00:1f.3: BAR 4 [io  0x6000-0x603f]","ts":"2026-07-31T12:12:56.000577275Z"}
+{"level":"warn","module":"runtime","msg":"[    0.499439] ACPI: PCI: Interrupt link LNKA configured for IRQ 10","ts":"2026-07-31T12:12:56.004263996Z"}
+{"level":"warn","module":"runtime","msg":"[    0.499602] ACPI: PCI: Interrupt link LNKB configured for IRQ 10","ts":"2026-07-31T12:12:56.006331322Z"}
+{"level":"warn","module":"runtime","msg":"[    0.500586] ACPI: PCI: Interrupt link LNKC configured for IRQ 11","ts":"2026-07-31T12:12:56.00835484Z"}
+{"level":"warn","module":"runtime","msg":"[    0.501583] ACPI: PCI: Interrupt link LNKD configured for IRQ 11","ts":"2026-07-31T12:12:56.010379113Z"}
+{"level":"warn","module":"runtime","msg":"[    0.502581] ACPI: PCI: Interrupt link LNKE configured for IRQ 10","ts":"2026-07-31T12:12:56.012388482Z"}
+{"level":"warn","module":"runtime","msg":"[    0.503581] ACPI: PCI: Interrupt link LNKF configured for IRQ 10","ts":"2026-07-31T12:12:56.014697357Z"}
+{"level":"warn","module":"runtime","msg":"[    0.504596] ACPI: PCI: Interrupt link LNKG configured for IRQ 11","ts":"2026-07-31T12:12:56.01686337Z"}
+{"level":"warn","module":"runtime","msg":"[    0.505582] ACPI: PCI: Interrupt link LNKH configured for IRQ 11","ts":"2026-07-31T12:12:56.018887357Z"}
+{"level":"warn","module":"runtime","msg":"[    0.506514] ACPI: PCI: Interrupt link GSIA configured for IRQ 16","ts":"2026-07-31T12:12:56.02086538Z"}
+{"level":"warn","module":"runtime","msg":"[    0.507458] ACPI: PCI: Interrupt link GSIB configured for IRQ 17","ts":"2026-07-31T12:12:56.022772923Z"}
+{"level":"warn","module":"runtime","msg":"[    0.508457] ACPI: PCI: Interrupt link GSIC configured for IRQ 18","ts":"2026-07-31T12:12:56.024651322Z"}
+{"level":"warn","module":"runtime","msg":"[    0.509457] ACPI: PCI: Interrupt link GSID configured for IRQ 19","ts":"2026-07-31T12:12:56.026561161Z"}
+{"level":"warn","module":"runtime","msg":"[    0.510457] ACPI: PCI: Interrupt link GSIE configured for IRQ 20","ts":"2026-07-31T12:12:56.028455552Z"}
+{"level":"warn","module":"runtime","msg":"[    0.511458] ACPI: PCI: Interrupt link GSIF configured for IRQ 21","ts":"2026-07-31T12:12:56.030351335Z"}
+{"level":"warn","module":"runtime","msg":"[    0.512457] ACPI: PCI: Interrupt link GSIG configured for IRQ 22","ts":"2026-07-31T12:12:56.032239023Z"}
+{"level":"warn","module":"runtime","msg":"[    0.513458] ACPI: PCI: Interrupt link GSIH configured for IRQ 23","ts":"2026-07-31T12:12:56.034140046Z"}
+{"level":"warn","module":"runtime","msg":"[    0.514564] iommu: Default domain type: Translated","ts":"2026-07-31T12:12:56.035813666Z"}
+{"level":"warn","module":"runtime","msg":"[    0.515452] iommu: DMA domain TLB invalidation policy: lazy mode","ts":"2026-07-31T12:12:56.037713245Z"}
+{"level":"warn","module":"runtime","msg":"[    0.516500] SCSI subsystem initialized","ts":"2026-07-31T12:12:56.038952776Z"}
+{"level":"warn","module":"runtime","msg":"[    0.517439] ACPI: bus type USB registered","ts":"2026-07-31T12:12:56.040287128Z"}
+{"level":"warn","module":"runtime","msg":"[    0.517466] usbcore: registered new interface driver usbfs","ts":"2026-07-31T12:12:56.042020289Z"}
+{"level":"warn","module":"runtime","msg":"[    0.518458] usbcore: registered new interface driver hub","ts":"2026-07-31T12:12:56.043707221Z"}
+{"level":"warn","module":"runtime","msg":"[    0.519456] usbcore: registered new device driver usb","ts":"2026-07-31T12:12:56.045335191Z"}
+{"level":"warn","module":"runtime","msg":"[    0.520527] efivars: Registered efivars operations","ts":"2026-07-31T12:12:56.046916018Z"}
+{"level":"warn","module":"runtime","msg":"[    0.521650] Bluetooth: Core ver 2.22","ts":"2026-07-31T12:12:56.0482674Z"}
+{"level":"warn","module":"runtime","msg":"[    0.522439] NET: Registered PF_BLUETOOTH protocol family","ts":"2026-07-31T12:12:56.049914116Z"}
+{"level":"warn","module":"runtime","msg":"[    0.522452] Bluetooth: HCI device and connection manager initialized","ts":"2026-07-31T12:12:56.051952105Z"}
+{"level":"warn","module":"runtime","msg":"[    0.523453] Bluetooth: HCI socket layer initialized","ts":"2026-07-31T12:12:56.053570908Z"}
+{"level":"warn","module":"runtime","msg":"[    0.524452] Bluetooth: L2CAP socket layer initialized","ts":"2026-07-31T12:12:56.055217473Z"}
+{"level":"warn","module":"runtime","msg":"[    0.525452] Bluetooth: SCO socket layer initialized","ts":"2026-07-31T12:12:56.056759034Z"}
+{"level":"warn","module":"runtime","msg":"[    0.526453] PCI: Using ACPI for IRQ routing","ts":"2026-07-31T12:12:56.058078678Z"}
+{"level":"warn","module":"runtime","msg":"[    0.527716] vgaarb: loaded","ts":"2026-07-31T12:12:56.059443162Z"}
+{"level":"warn","module":"runtime","msg":"[    0.528439] clocksource: Switched to clocksource tsc-early","ts":"2026-07-31T12:12:56.061300075Z"}
+{"level":"warn","module":"runtime","msg":"[    0.529325] pnp: PnP ACPI init","ts":"2026-07-31T12:12:56.062378936Z"}
+{"level":"warn","module":"runtime","msg":"[    0.530437] system 00:04: [mem 0xe0000000-0xefffffff window] has been reserved","ts":"2026-07-31T12:12:56.06473788Z"}
+{"level":"warn","module":"runtime","msg":"[    0.532987] pnp: PnP ACPI: found 5 devices","ts":"2026-07-31T12:12:56.066340293Z"}
+{"level":"warn","module":"runtime","msg":"[    0.539912] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns","ts":"2026-07-31T12:12:56.074697632Z"}
+{"level":"warn","module":"runtime","msg":"[    0.542667] NET: Registered PF_INET protocol family","ts":"2026-07-31T12:12:56.076261476Z"}
+{"level":"warn","module":"runtime","msg":"[    0.544239] IP idents hash table entries: 8192 (order: 4, 65536 bytes, linear)","ts":"2026-07-31T12:12:56.078562947Z"}
+{"level":"warn","module":"runtime","msg":"[    0.546660] tcp_listen_portaddr_hash hash table entries: 256 (order: 0, 4096 bytes, linear)","ts":"2026-07-31T12:12:56.081287759Z"}
+{"level":"warn","module":"runtime","msg":"[    0.549269] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)","ts":"2026-07-31T12:12:56.083713245Z"}
+{"level":"warn","module":"runtime","msg":"[    0.551667] TCP established hash table entries: 4096 (order: 3, 32768 bytes, linear)","ts":"2026-07-31T12:12:56.08613803Z"}
+{"level":"warn","module":"runtime","msg":"[    0.554088] TCP bind hash table entries: 4096 (order: 5, 131072 bytes, linear)","ts":"2026-07-31T12:12:56.088378212Z"}
+{"level":"warn","module":"runtime","msg":"[    0.556341] TCP: Hash tables configured (established 4096 bind 4096)","ts":"2026-07-31T12:12:56.090380371Z"}
+{"level":"warn","module":"runtime","msg":"[    0.558346] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)","ts":"2026-07-31T12:12:56.092417185Z"}
+{"level":"warn","module":"runtime","msg":"[    0.560370] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)","ts":"2026-07-31T12:12:56.094608221Z"}
+{"level":"warn","module":"runtime","msg":"[    0.562578] NET: Registered PF_UNIX/PF_LOCAL protocol family","ts":"2026-07-31T12:12:56.096439634Z"}
+{"level":"warn","module":"runtime","msg":"[    0.564451] RPC: Registered named UNIX socket transport module.","ts":"2026-07-31T12:12:56.098355764Z"}
+{"level":"warn","module":"runtime","msg":"[    0.566304] RPC: Registered udp transport module.","ts":"2026-07-31T12:12:56.099861468Z"}
+{"level":"warn","module":"runtime","msg":"[    0.567808] RPC: Registered tcp transport module.","ts":"2026-07-31T12:12:56.101355108Z"}
+{"level":"warn","module":"runtime","msg":"[    0.569305] RPC: Registered tcp-with-tls transport module.","ts":"2026-07-31T12:12:56.103132586Z"}
+{"level":"warn","module":"runtime","msg":"[    0.571086] RPC: Registered tcp NFSv4.1 backchannel transport module.","ts":"2026-07-31T12:12:56.105146363Z"}
+{"level":"warn","module":"runtime","msg":"[    0.573102] pci 0000:00:04.0: ROM [mem 0x20000000-0x2007ffff pref]: assigned","ts":"2026-07-31T12:12:56.107350563Z"}
+{"level":"warn","module":"runtime","msg":"[    0.575302] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]","ts":"2026-07-31T12:12:56.109317399Z"}
+{"level":"warn","module":"runtime","msg":"[    0.577267] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]","ts":"2026-07-31T12:12:56.111282171Z"}
+{"level":"warn","module":"runtime","msg":"[    0.579231] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]","ts":"2026-07-31T12:12:56.113417265Z"}
+{"level":"warn","module":"runtime","msg":"[    0.581364] pci_bus 0000:00: resource 7 [mem 0x20000000-0xdfffffff window]","ts":"2026-07-31T12:12:56.115560112Z"}
+{"level":"warn","module":"runtime","msg":"[    0.583508] pci_bus 0000:00: resource 8 [mem 0xf0000000-0xfebfffff window]","ts":"2026-07-31T12:12:56.117711866Z"}
+{"level":"warn","module":"runtime","msg":"[    0.585660] pci_bus 0000:00: resource 9 [mem 0x380000000000-0x3807ffffffff window]","ts":"2026-07-31T12:12:56.120065117Z"}
+{"level":"warn","module":"runtime","msg":"[    0.588233] PCI: CLS 0 bytes, default 64","ts":"2026-07-31T12:12:56.121537688Z"}
+{"level":"warn","module":"runtime","msg":"[    0.590221] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)","ts":"2026-07-31T12:12:56.124321389Z"}
+{"level":"warn","module":"runtime","msg":"[    0.594249] software IO TLB: mapped [mem 0x0000000017200000-0x000000001b200000] (64MB)","ts":"2026-07-31T12:12:56.128782301Z"}
+{"level":"warn","module":"runtime","msg":"[    0.599314] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x1fb633008a4, max_idle_ns: 440795292230 ns","ts":"2026-07-31T12:12:56.134511043Z"}
+{"level":"warn","module":"runtime","msg":"[    0.604611] clocksource: Switched to clocksource tsc","ts":"2026-07-31T12:12:56.138265972Z"}
+{"level":"warn","module":"runtime","msg":"[    0.606475] Initialise system trusted keyrings","ts":"2026-07-31T12:12:56.139931679Z"}
+{"level":"warn","module":"runtime","msg":"[    0.607916] workingset: timestamp_bits=46 max_order=17 bucket_order=0","ts":"2026-07-31T12:12:56.141982043Z"}
+{"level":"warn","module":"runtime","msg":"[    0.609989] squashfs: version 4.0 (2009/01/31) Phillip Lougher","ts":"2026-07-31T12:12:56.143875838Z"}
+{"level":"warn","module":"runtime","msg":"[    0.611866] NFS: Registering the id_resolver key type","ts":"2026-07-31T12:12:56.145510734Z"}
+{"level":"warn","module":"runtime","msg":"[    0.613463] Key type id_resolver registered","ts":"2026-07-31T12:12:56.149245082Z"}
+{"level":"warn","module":"runtime","msg":"[    0.617310] Key type id_legacy registered","ts":"2026-07-31T12:12:56.154225656Z"}
+{"level":"warn","module":"runtime","msg":"[    0.622299] fuse: init (API version 7.41)","ts":"2026-07-31T12:12:56.159065397Z"}
+{"level":"warn","module":"runtime","msg":"[    0.666886] xor: automatically using best checksumming function   avx","ts":"2026-07-31T12:12:56.207299847Z"}
+{"level":"warn","module":"runtime","msg":"[    0.675329] Key type asymmetric registered","ts":"2026-07-31T12:12:56.211672429Z"}
+{"level":"warn","module":"runtime","msg":"[    0.679703] Asymmetric key parser 'x509' registered","ts":"2026-07-31T12:12:56.216930416Z"}
+{"level":"warn","module":"runtime","msg":"[    0.707457] ACPI: \\_SB_.GSIF: Enabled at IRQ 21","ts":"2026-07-31T12:12:56.243072903Z"}
+{"level":"warn","module":"runtime","msg":"[    0.717291] ACPI: \\_SB_.GSIG: Enabled at IRQ 22","ts":"2026-07-31T12:12:56.252643407Z"}
+{"level":"warn","module":"runtime","msg":"[    0.726436] ACPI: \\_SB_.GSIH: Enabled at IRQ 23","ts":"2026-07-31T12:12:56.261539524Z"}
+{"level":"warn","module":"runtime","msg":"[    0.734860] ACPI: \\_SB_.GSIE: Enabled at IRQ 20","ts":"2026-07-31T12:12:56.269757729Z"}
+{"level":"warn","module":"runtime","msg":"[    0.742449] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled","ts":"2026-07-31T12:12:56.278234145Z"}
+{"level":"warn","module":"runtime","msg":"[    0.746765] 00:02: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A","ts":"2026-07-31T12:12:56.282925016Z"}
+{"level":"warn","module":"runtime","msg":"[    0.755808] software IO TLB: Memory encryption is active and system is using DMA bounce buffers","ts":"2026-07-31T12:12:56.292483472Z"}
+{"level":"warn","module":"runtime","msg":"[    0.761462] Linux agpgart interface v0.103","ts":"2026-07-31T12:12:56.295655538Z"}
+{"level":"warn","module":"runtime","msg":"[    0.763726] ACPI: bus type drm_connector registered","ts":"2026-07-31T12:12:56.298142199Z"}
+{"level":"warn","module":"runtime","msg":"[    0.766261] brd: module loaded","ts":"2026-07-31T12:12:56.299317146Z"}
+{"level":"warn","module":"runtime","msg":"[    0.767458] virtio_blk virtio2: 1/0/0 default/read/poll queues","ts":"2026-07-31T12:12:56.301365839Z"}
+{"level":"warn","module":"runtime","msg":"[    0.771396] virtio_blk virtio2: [vda] 5242880 512-byte logical blocks (2.68 GB/2.50 GiB)","ts":"2026-07-31T12:12:56.306011226Z"}
+{"level":"warn","module":"runtime","msg":"[    0.775393] ACPI: \\_SB_.GSIA: Enabled at IRQ 16","ts":"2026-07-31T12:12:56.308957157Z"}
+{"level":"warn","module":"runtime","msg":"[    0.778546] ahci 0000:00:1f.2: AHCI vers 0001.0000, 32 command slots, 1.5 Gbps, SATA mode","ts":"2026-07-31T12:12:56.313140888Z"}
+{"level":"warn","module":"runtime","msg":"[    0.781087] ahci 0000:00:1f.2: 6/6 ports implemented (port mask 0x3f)","ts":"2026-07-31T12:12:56.315208999Z"}
+{"level":"warn","module":"runtime","msg":"[    0.783156] ahci 0000:00:1f.2: flags: 64bit ncq only","ts":"2026-07-31T12:12:56.316796644Z"}
+{"level":"warn","module":"runtime","msg":"[    0.789716] scsi host0: ahci","ts":"2026-07-31T12:12:56.322731105Z"}
+{"level":"warn","module":"runtime","msg":"[    0.790758] scsi host1: ahci","ts":"2026-07-31T12:12:56.323760591Z"}
+{"level":"warn","module":"runtime","msg":"[    0.791772] scsi host2: ahci","ts":"2026-07-31T12:12:56.324783267Z"}
+{"level":"warn","module":"runtime","msg":"[    0.792792] scsi host3: ahci","ts":"2026-07-31T12:12:56.325774912Z"}
+{"level":"warn","module":"runtime","msg":"[    0.793716] scsi host4: ahci","ts":"2026-07-31T12:12:56.326777445Z"}
+{"level":"warn","module":"runtime","msg":"[    0.794790] scsi host5: ahci","ts":"2026-07-31T12:12:56.327772001Z"}
+{"level":"warn","module":"runtime","msg":"[    0.795714] ata1: SATA max UDMA/133 abar m4096@0x80000000 port 0x80000100 irq 28 lpm-pol 0","ts":"2026-07-31T12:12:56.330375241Z"}
+{"level":"warn","module":"runtime","msg":"[    0.798335] ata2: SATA max UDMA/133 abar m4096@0x80000000 port 0x80000180 irq 28 lpm-pol 0","ts":"2026-07-31T12:12:56.333028783Z"}
+{"level":"warn","module":"runtime","msg":"[    0.801010] ata3: SATA max UDMA/133 abar m4096@0x80000000 port 0x80000200 irq 28 lpm-pol 0","ts":"2026-07-31T12:12:56.335658764Z"}
+{"level":"warn","module":"runtime","msg":"[    0.803619] ata4: SATA max UDMA/133 abar m4096@0x80000000 port 0x80000280 irq 28 lpm-pol 0","ts":"2026-07-31T12:12:56.338269765Z"}
+{"level":"warn","module":"runtime","msg":"[    0.806227] ata5: SATA max UDMA/133 abar m4096@0x80000000 port 0x80000300 irq 28 lpm-pol 0","ts":"2026-07-31T12:12:56.340851407Z"}
+{"level":"warn","module":"runtime","msg":"[    0.808810] ata6: SATA max UDMA/133 abar m4096@0x80000000 port 0x80000380 irq 28 lpm-pol 0","ts":"2026-07-31T12:12:56.343417166Z"}
+{"level":"warn","module":"runtime","msg":"[    0.812505] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.","ts":"2026-07-31T12:12:56.347004192Z"}
+{"level":"warn","module":"runtime","msg":"[    0.815143] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.","ts":"2026-07-31T12:12:56.350153246Z"}
+{"level":"warn","module":"runtime","msg":"[    0.818110] tun: Universal TUN/TAP device driver, 1.6","ts":"2026-07-31T12:12:56.351746562Z"}
+{"level":"warn","module":"runtime","msg":"[    0.822397] e100: Intel(R) PRO/100 Network Driver","ts":"2026-07-31T12:12:56.35605041Z"}
+{"level":"warn","module":"runtime","msg":"[    0.824079] e100: Copyright(c) 1999-2006 Intel Corporation","ts":"2026-07-31T12:12:56.357855537Z"}
+{"level":"warn","module":"runtime","msg":"[    0.825816] e1000: Intel(R) PRO/1000 Network Driver","ts":"2026-07-31T12:12:56.359394026Z"}
+{"level":"warn","module":"runtime","msg":"[    0.827340] e1000: Copyright (c) 1999-2006 Intel Corporation.","ts":"2026-07-31T12:12:56.361180356Z"}
+{"level":"warn","module":"runtime","msg":"[    0.829134] e1000e: Intel(R) PRO/1000 Network Driver","ts":"2026-07-31T12:12:56.3627316Z"}
+{"level":"warn","module":"runtime","msg":"[    0.830676] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.","ts":"2026-07-31T12:12:56.364566365Z"}
+{"level":"warn","module":"runtime","msg":"[    0.832523] igb: Intel(R) Gigabit Ethernet Network Driver","ts":"2026-07-31T12:12:56.366296601Z"}
+{"level":"warn","module":"runtime","msg":"[    0.834242] igb: Copyright (c) 2007-2014 Intel Corporation.","ts":"2026-07-31T12:12:56.368075227Z"}
+{"level":"warn","module":"runtime","msg":"[    0.836057] usbcore: registered new interface driver usbserial_generic","ts":"2026-07-31T12:12:56.370175066Z"}
+{"level":"warn","module":"runtime","msg":"[    0.838126] usbserial: USB Serial support registered for generic","ts":"2026-07-31T12:12:56.372103713Z"}
+{"level":"warn","module":"runtime","msg":"[    0.840060] usbcore: registered new interface driver ftdi_sio","ts":"2026-07-31T12:12:56.373953966Z"}
+{"level":"warn","module":"runtime","msg":"[    0.841901] usbserial: USB Serial support registered for FTDI USB Serial Device","ts":"2026-07-31T12:12:56.376236545Z"}
+{"level":"warn","module":"runtime","msg":"[    0.844185] usbcore: registered new interface driver pl2303","ts":"2026-07-31T12:12:56.377987938Z"}
+{"level":"warn","module":"runtime","msg":"[    0.845937] usbserial: USB Serial support registered for pl2303","ts":"2026-07-31T12:12:56.379872628Z"}
+{"level":"warn","module":"runtime","msg":"[    0.847855] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12","ts":"2026-07-31T12:12:56.382375261Z"}
+{"level":"warn","module":"runtime","msg":"[    0.853257] serio: i8042 KBD port at 0x60,0x64 irq 1","ts":"2026-07-31T12:12:56.386878946Z"}
+{"level":"warn","module":"runtime","msg":"[    0.854856] serio: i8042 AUX port at 0x60,0x64 irq 12","ts":"2026-07-31T12:12:56.388505876Z"}
+{"level":"warn","module":"runtime","msg":"[    0.856506] mousedev: PS/2 mouse device common for all mice","ts":"2026-07-31T12:12:56.390320029Z"}
+{"level":"warn","module":"runtime","msg":"[    0.858750] input: AT Raw Set 2 keyboard as /devices/platform/i8042/serio0/input/input0","ts":"2026-07-31T12:12:56.393355067Z"}
+{"level":"warn","module":"runtime","msg":"[    0.861356] rtc_cmos 00:03: RTC can wake from S4","ts":"2026-07-31T12:12:56.394873966Z"}
+{"level":"warn","module":"runtime","msg":"[    0.866059] rtc_cmos 00:03: registered as rtc0","ts":"2026-07-31T12:12:56.399524306Z"}
+{"level":"warn","module":"runtime","msg":"[    0.870357] rtc_cmos 00:03: alarms up to one day, y3k, 242 bytes nvram","ts":"2026-07-31T12:12:56.404485877Z"}
+{"level":"warn","module":"runtime","msg":"[    0.873929] i801_smbus 0000:00:1f.3: Enabling SMBus device","ts":"2026-07-31T12:12:56.40772712Z"}
+{"level":"warn","module":"runtime","msg":"[    0.875735] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@lists.linux.dev","ts":"2026-07-31T12:12:56.410582058Z"}
+{"level":"warn","module":"runtime","msg":"[    0.879060] i801_smbus 0000:00:1f.3: SMBus using PCI interrupt","ts":"2026-07-31T12:12:56.413020413Z"}
+{"level":"warn","module":"runtime","msg":"[    0.881016] intel_pstate: CPU model not supported","ts":"2026-07-31T12:12:56.414550721Z"}
+{"level":"warn","module":"runtime","msg":"[    0.882597] i2c i2c-0: Memory type 0x07 not supported yet, not instantiating SPD","ts":"2026-07-31T12:12:56.417002415Z"}
+{"level":"warn","module":"runtime","msg":"[    0.884961] sdhci: Secure Digital Host Controller Interface driver","ts":"2026-07-31T12:12:56.418975261Z"}
+{"level":"warn","module":"runtime","msg":"[    0.886935] sdhci: Copyright(c) Pierre Ossman","ts":"2026-07-31T12:12:56.420380964Z"}
+{"level":"warn","module":"runtime","msg":"[    0.888357] sdhci-pltfm: SDHCI platform and OF driver helper","ts":"2026-07-31T12:12:56.422220946Z"}
+{"level":"warn","module":"runtime","msg":"[    0.890198] usbcore: registered new interface driver usbhid","ts":"2026-07-31T12:12:56.423993727Z"}
+{"level":"warn","module":"runtime","msg":"[    0.891941] usbhid: USB HID core driver","ts":"2026-07-31T12:12:56.425206182Z"}
+{"level":"warn","module":"runtime","msg":"[    0.893409] NET: Registered PF_INET6 protocol family","ts":"2026-07-31T12:12:56.427018775Z"}
+{"level":"warn","module":"runtime","msg":"[    0.895182] Segment Routing with IPv6","ts":"2026-07-31T12:12:56.428443462Z"}
+{"level":"warn","module":"runtime","msg":"[    0.896392] In-situ OAM (IOAM) with IPv6","ts":"2026-07-31T12:12:56.429705797Z"}
+{"level":"warn","module":"runtime","msg":"[    0.897674] NET: Registered PF_PACKET protocol family","ts":"2026-07-31T12:12:56.43131501Z"}
+{"level":"warn","module":"runtime","msg":"[    0.899267] Bridge firewalling registered","ts":"2026-07-31T12:12:56.432621843Z"}
+{"level":"warn","module":"runtime","msg":"[    0.900585] Key type dns_resolver registered","ts":"2026-07-31T12:12:56.434025886Z"}
+{"level":"warn","module":"runtime","msg":"[    0.902008] NET: Registered PF_VSOCK protocol family","ts":"2026-07-31T12:12:56.435649111Z"}
+{"level":"warn","module":"runtime","msg":"[    0.906717] IPI shorthand broadcast: enabled","ts":"2026-07-31T12:12:56.440187516Z"}
+{"level":"warn","module":"runtime","msg":"[    0.908154] AES CTR mode by8 optimization enabled","ts":"2026-07-31T12:12:56.441701622Z"}
+{"level":"warn","module":"runtime","msg":"[    0.910969] sched_clock: Marking stable (577494963, 332709152)->(1297751705, -387547590)","ts":"2026-07-31T12:12:56.445565176Z"}
+{"level":"warn","module":"runtime","msg":"[    0.913566] Loading compiled-in X.509 certificates","ts":"2026-07-31T12:12:56.44717862Z"}
+{"level":"warn","module":"runtime","msg":"[    0.970241] printk: legacy console [netcon0] enabled","ts":"2026-07-31T12:12:56.503890052Z"}
+{"level":"warn","module":"runtime","msg":"[    0.979132] netconsole: network logging started","ts":"2026-07-31T12:12:56.512642509Z"}
+{"level":"warn","module":"runtime","msg":"[    0.982284] clk: Disabling unused clocks","ts":"2026-07-31T12:12:56.515595984Z"}
+{"level":"warn","module":"runtime","msg":"[    1.124728] ata6: SATA link down (SStatus 0 SControl 300)","ts":"2026-07-31T12:12:56.658410662Z"}
+{"level":"warn","module":"runtime","msg":"[    1.126881] ata3: SATA link down (SStatus 0 SControl 300)","ts":"2026-07-31T12:12:56.660568152Z"}
+{"level":"warn","module":"runtime","msg":"[    1.129106] ata5: SATA link down (SStatus 0 SControl 300)","ts":"2026-07-31T12:12:56.662839375Z"}
+{"level":"warn","module":"runtime","msg":"[    1.131312] ata1: SATA link down (SStatus 0 SControl 300)","ts":"2026-07-31T12:12:56.664971113Z"}
+{"level":"warn","module":"runtime","msg":"[    1.133436] ata4: SATA link down (SStatus 0 SControl 300)","ts":"2026-07-31T12:12:56.667076914Z"}
+{"level":"warn","module":"runtime","msg":"[    1.135550] ata2: SATA link down (SStatus 0 SControl 300)","ts":"2026-07-31T12:12:56.669186276Z"}
+{"level":"warn","module":"runtime","msg":"[    1.151137] Freeing unused kernel image (initmem) memory: 17284K","ts":"2026-07-31T12:12:56.68506482Z"}
+{"level":"warn","module":"runtime","msg":"[    1.153063] Write protecting the kernel read-only data: 18432k","ts":"2026-07-31T12:12:56.687092793Z"}
+{"level":"warn","module":"runtime","msg":"[    1.155841] Freeing unused kernel image (rodata/data gap) memory: 1828K","ts":"2026-07-31T12:12:56.689932283Z"}
+{"level":"warn","module":"runtime","msg":"[    1.157929] Run /init as init process","ts":"2026-07-31T12:12:56.691147225Z"}
+{"level":"warn","module":"runtime","msg":"[    1.182811] device-mapper: verity: sha256 using shash \"sha256-ni\"","ts":"2026-07-31T12:12:56.716409358Z"}
+{"level":"warn","module":"runtime","msg":"[    1.290076] input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input2","ts":"2026-07-31T12:12:56.823803425Z"}
+{"level":"info","module":"runtime","msg":"Runtime is starting","ts":"2026-07-31T12:12:54.950866844Z"}
+{"level":"info","module":"runtime/tdx","msg":"Mounting required filesystems","ts":"2026-07-31T12:12:54.956084358Z"}
+{"level":"info","module":"runtime/tdx","msg":"Setting up signal handlers","ts":"2026-07-31T12:12:54.961412739Z"}
+{"level":"info","module":"runtime/tdx","msg":"Early initialization completed","ts":"2026-07-31T12:12:54.969884006Z"}
+{"level":"info","module":"runtime","msg":"Establishing connection with the worker host","ts":"2026-07-31T12:12:54.980236976Z"}
+{"level":"info","module":"runtime/protocol","msg":"Starting protocol reader thread","ts":"2026-07-31T12:12:55.980533587Z"}
+{"level":"info","module":"runtime/protocol","msg":"Starting protocol writer thread","ts":"2026-07-31T12:12:56.002179456Z"}
+{"consensus_backend":"tendermint","consensus_chain_context":"0b91b8e4e44b2003a7c5e23ddadb5e14ef5345c0ebcb3ddcae07fa2f244cab76","consensus_protocol_version":"Version { major: 7, minor: 0, patch: 0 }","level":"info","local_config":"{}","module":"runtime/protocol","msg":"Received host environment information","ts":"2026-07-31T12:12:56.024223883Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Starting consensus verifier","ts":"2026-07-31T12:12:56.070478162Z"}
+{"level":"info","module":"runtime/dispatcher","msg":"Starting the runtime dispatcher","ts":"2026-07-31T12:12:56.083683361Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Loading trusted state","ts":"2026-07-31T12:12:56.099294575Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Checking chain context change","ts":"2026-07-31T12:12:56.122364205Z"}
+{"app_id":"rofl1qqexcu4v9j0n8dj7zktlhkwaht74rwp6ts2hdc57","level":"info","module":"runtime/modules/rofl/app","msg":"starting processor","ts":"2026-07-31T12:12:56.132222068Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Consensus chain context hasn't changed","ts":"2026-07-31T12:12:56.14270357Z"}
+{"level":"info","module":"runtime/modules/rofl/app","msg":"entering processor loop","ts":"2026-07-31T12:12:56.150096751Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Consensus verifier initialized","trust_root_chain_context":"\"0b91b8e4e44b2003a7c5e23ddadb5e14ef5345c0ebcb3ddcae07fa2f244cab76\"","trust_root_hash":"\"e2e6a28a420c0b9d7445d7c91788b68eb801d7978a1d637c8465904b3e15d3e1\"","trust_root_height":32776878,"trust_root_runtime_id":"000000000000000000000000000000000000000000000000a6d1e3ebf60dff6c","ts":"2026-07-31T12:12:56.156676212Z"}
+{"level":"info","module":"runtime/modules/rofl/app/watchdog","msg":"starting watchdog task","ts":"2026-07-31T12:12:56.172592607Z"}
+{"level":"info","module":"runtime/modules/rofl/app/registration","msg":"starting registration task","ts":"2026-07-31T12:12:56.179025909Z"}
+{"latest_height":33256435,"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Consensus verifier synced","ts":"2026-07-31T12:12:56.18459557Z"}
+{"level":"info","module":"runtime/modules/rofl/app/notifier","msg":"starting notifier task","ts":"2026-07-31T12:12:56.19110946Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"Verifying state freshness using prove freshness transaction","ts":"2026-07-31T12:12:56.197284977Z"}
+{"level":"info","module":"runtime/attestation","msg":"Initializing the runtime key report","ts":"2026-07-31T12:12:56.203098774Z"}
+{"level":"info","module":"runtime/attestation","msg":"Configuring quote policy","ts":"2026-07-31T12:12:57.625293383Z"}
+{"level":"info","module":"runtime/attestation","msg":"Configuring quote for the runtime attestation key binding","ts":"2026-07-31T12:12:57.649389905Z"}
+{"level":"info","module":"runtime/consensus/cometbft/verifier","msg":"State freshness successfully verified","ts":"2026-07-31T12:13:00.746387246Z"}
+{"level":"info","module":"runtime/attestation","msg":"Updating endorsed TEE capability","ts":"2026-07-31T12:13:00.773247947Z"}
+{"epoch":55411,"last_registration_epoch":null,"level":"info","module":"runtime/modules/rofl/app/registration","msg":"refreshing registration","ts":"2026-07-31T12:13:07.132845598Z"}
+{"level":"info","module":"runtime/modules/rofl/app/registration","msg":"refreshed registration","result":"Simple(NullValue)","ts":"2026-07-31T12:13:17.694413545Z"}
+{"level":"info","module":"runtime/modules/rofl/app","msg":"initial registration completed","ts":"2026-07-31T12:13:17.723574147Z"}
+{"level":"info","module":"runtime/modules/rofl/app","msg":"starting application","ts":"2026-07-31T12:13:17.743456254Z"}
+{"level":"info","module":"runtime/modules/rofl/app","msg":"performing app-specific post-registration initialization","ts":"2026-07-31T12:13:17.763346283Z"}
+{"level":"info","module":"runtime/appd/services/kms","msg":"starting KMS service","ts":"2026-07-31T12:13:17.777747371Z"}
+{"level":"info","module":"runtime/appd/services/kms","msg":"attempting to obtain the root key for our application","ts":"2026-07-31T12:13:17.791484262Z"}
+{"level":"info","module":"runtime/appd/services/kms","msg":"KMS service initialized","ts":"2026-07-31T12:13:29.064034599Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"initializing stage 2 storage","ts":"2026-07-31T12:13:29.085934794Z"}
+{"level":"info","module":"runtime/global","msg":"Device /dev/mapper/part-storage is not a valid LUKS device.","ts":"2026-07-31T12:13:29.250295911Z"}
+{"level":"warn","module":"runtime","msg":"Wiping device to initialize integrity checksum.","ts":"2026-07-31T12:13:39.688121282Z"}
+{"level":"warn","module":"runtime","msg":"You can interrupt this by pressing CTRL+c (rest of not wiped device will contain invalid checksum).","ts":"2026-07-31T12:13:39.690608598Z"}
+{"level":"warn","module":"runtime","msg":"[   44.216084] alg: No test for authenc(hmac(sha256),xts(aes)) (authenc(hmac(sha256-ni),xts-aes-vaes-avx2))","ts":"2026-07-31T12:13:39.750356462Z"}
+{"level":"warn","module":"runtime","msg":"Warning: keyslot operation could fail as it requires more than available memory.","ts":"2026-07-31T12:13:41.907643993Z"}
+{"level":"info","module":"runtime/global","msg":"mke2fs 1.47.0 (5-Feb-2023)","ts":"2026-07-31T12:13:41.976997696Z"}
+{"level":"warn","module":"runtime","msg":"Creating filesystem with 474112 1k blocks and 118320 inodes","ts":"2026-07-31T12:13:43.88339993Z"}
+{"level":"warn","module":"runtime","msg":"Filesystem UUID: 4386ee09-1b33-424d-baa9-ae825c4cbeb4","ts":"2026-07-31T12:13:43.884648315Z"}
+{"level":"warn","module":"runtime","msg":"Superblock backups stored on blocks:","ts":"2026-07-31T12:13:43.885593319Z"}
+{"level":"warn","module":"runtime","msg":"8193, 24577, 40961, 57345, 73729, 204801, 221185, 401409","ts":"2026-07-31T12:13:43.888268207Z"}
+{"level":"warn","module":"runtime","msg":"","ts":"2026-07-31T12:13:43.888390052Z"}
+{"level":"warn","module":"runtime","msg":"Allocating group tables:  0/58\b\b\b\b\b     \b\b\b\b\bdone","ts":"2026-07-31T12:13:43.890656976Z"}
+{"level":"warn","module":"runtime","msg":"Writing inode tables:  0/58\b\b\b\b\b     \b\b\b\b\bdone","ts":"2026-07-31T12:13:43.893049393Z"}
+{"level":"warn","module":"runtime","msg":"Creating journal (8192 blocks): done","ts":"2026-07-31T12:13:43.962730038Z"}
+{"level":"warn","module":"runtime","msg":"Writing superblocks and filesystem accounting information:  0/58\b\b\b\b\b     \b\b\b\b\bdone","ts":"2026-07-31T12:13:43.984333211Z"}
+{"level":"warn","module":"runtime","msg":"","ts":"2026-07-31T12:13:43.984453782Z"}
+{"level":"info","module":"runtime/storage","msg":"filesystem is already as big as the device, no resize needed","ts":"2026-07-31T12:13:42.098107318Z"}
+{"level":"warn","module":"runtime","msg":"[   48.462383] EXT4-fs (dm-4): mounted filesystem 4386ee09-1b33-424d-baa9-ae825c4cbeb4 r/w with ordered data mode. Quota mode: disabled.","ts":"2026-07-31T12:13:43.997077009Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"starting the API server","ts":"2026-07-31T12:13:42.193897697Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"initializing container environment","ts":"2026-07-31T12:13:42.199562442Z"}
+{"level":"info","module":"runtime/global","msg":"udhcpc: started, v1.36.1","ts":"2026-07-31T12:13:42.208590146Z"}
+{"level":"info","module":"runtime/global","msg":"udhcpc: broadcasting discover","ts":"2026-07-31T12:13:42.221346051Z"}
+{"level":"info","module":"runtime/global","msg":"udhcpc: broadcasting select for 10.0.2.15, server 10.0.2.2","ts":"2026-07-31T12:13:42.227915918Z"}
+{"level":"warn","module":"runtime","msg":"{\"msg\":\"udhcpc: lease of 10.0.2.15 obtained from 10.0.2.2, lease time 86400\",\"level\":\"INFO\",\"ts\":\"2026-07-31T12:13:42.242694457Z/etc/udhcpc.d/50default: Adding DNS 10.0.2.3","ts":"2026-07-31T12:13:44.136512157Z"}
+{"level":"warn","module":"runtime","msg":"\",\"module\":\"global\"}","ts":"2026-07-31T12:13:44.138187234Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"starting proxy","ts":"2026-07-31T12:13:42.848849948Z"}
+{"level":"info","module":"runtime/proxy","msg":"no port mappings are configured, not starting proxy","ts":"2026-07-31T12:13:42.864589491Z"}
+{"epoch":55411,"last_registration_epoch":55411,"level":"info","module":"runtime/modules/rofl/app/registration","msg":"refreshing registration","ts":"2026-07-31T12:13:42.889611599Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"initializing container environment variables","ts":"2026-07-31T12:13:42.920677607Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"provisioned environment variable","name":"ENABLE_METRICS","ts":"2026-07-31T12:13:42.943290359Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"provisioned environment variable","name":"PROMETHEUS_AGENT_RETENTION_MAX_TIME","ts":"2026-07-31T12:13:42.970340904Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"provisioned environment variable","name":"PROMETHEUS_REMOTE_WRITE_SAMPLE_AGE_LIMIT","ts":"2026-07-31T12:13:42.994480055Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"provisioned environment variable","name":"PROMETHEUS_REMOTE_WRITE_URL","ts":"2026-07-31T12:13:43.013591236Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"provisioned environment variable","name":"PROMETHEUS_REMOTE_WRITE_USERNAME","ts":"2026-07-31T12:13:43.029534969Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"provisioned environment variable","name":"PROMETHEUS_SCRAPE_INTERVAL","ts":"2026-07-31T12:13:43.043412522Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"initializing container secrets","ts":"2026-07-31T12:13:43.055406045Z"}
+{"level":"warn","module":"runtime","msg":"2744ad99db4b7195958c1dc81","ts":"2026-07-31T12:13:45.005004447Z"}
+{"level":"info","module":"runtime/secrets","msg":"provisioned secret","pub_name":"prometheus_remote_write_password","ts":"2026-07-31T12:13:43.118904351Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"starting containers","ts":"2026-07-31T12:13:43.125522598Z"}
+{"level":"warn","module":"runtime","msg":"53ce2ea5255c851c270b6f7ab9eb99511026ac541fdc3e8862f006a85079e6a9","ts":"2026-07-31T12:13:45.581945407Z"}
+{"level":"info","module":"runtime/global","msg":"Trying to pull docker.io/prom/prometheus:latest...","ts":"2026-07-31T12:13:43.912338929Z"}
+{"level":"info","module":"runtime/global","msg":"Getting image source signatures","ts":"2026-07-31T12:13:44.766512077Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:adbf4a271e0bc5b7b6e95895ecae49a7242972225086b18aa2ca07d543f3e092","ts":"2026-07-31T12:13:44.779654232Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:c93f261857c30539c2598b304472fa5c9a1a511a0c0274fb574661623b38d2e2","ts":"2026-07-31T12:13:44.793100821Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:bb2e5dc6c183a284cfd23d7b632a41ff8af7436f0c336a7264001ff144784bcb","ts":"2026-07-31T12:13:44.810802694Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:8f61177de8746b11021c2155bdd22aee2ce5ce9ee3e08707500ea61d71e2bf20","ts":"2026-07-31T12:13:44.823900813Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:583f82cceb0a5315fa2cd32ebffeacc08130f939658d586c159ac041b93abce2","ts":"2026-07-31T12:13:44.835471734Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:e916d48a461f4337dc988268435683c44594c2130030f8bce18c1f865fd13e28","ts":"2026-07-31T12:13:44.847799123Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:d0a8c2721aab5a2706ddb81e18af3095c300ec11de8104dab6e5bb30d8a0e2ba","ts":"2026-07-31T12:13:44.886813153Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:f46d213c154eb80c56ae3b809688c0f5aeaeb33d5d93ec9804c5719f7b59cd23","ts":"2026-07-31T12:13:45.319898187Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:9ac65e01e9f75ca4fa5e1c325786242b428cfda347432d144d6f6b095ece8988","ts":"2026-07-31T12:13:46.703274373Z"}
+{"level":"info","module":"runtime/global","msg":"Copying config sha256:8da6d95a8747c08872fbffa86d35a9c39433cbe908ce8e5939ad34087cceac86","ts":"2026-07-31T12:13:50.994659758Z"}
+{"level":"info","module":"runtime/global","msg":"Writing manifest to image destination","ts":"2026-07-31T12:13:51.016259144Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c63c7615b6fb08b302562eb149c74e6a4ec6103ae1ca71cb7ce948","ts":"2026-07-31T12:13:53.016824946Z"}
+{"level":"info","module":"runtime/global","msg":"Trying to pull docker.io/prom/node-exporter:v1.11.1...","ts":"2026-07-31T12:13:51.192161559Z"}
+{"level":"info","module":"runtime/global","msg":"Getting image source signatures","ts":"2026-07-31T12:13:52.009203748Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:fe82e83000f46b7554da5cacf542045cdf6d1582c2be0d86855575beb44a330f","ts":"2026-07-31T12:13:52.034439285Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:a6680b927350cc00b395133816b089a777ad1a8e4e799a000f9a9f166a0c4f7e","ts":"2026-07-31T12:13:52.05652588Z"}
+{"level":"info","module":"runtime/global","msg":"Copying blob sha256:a2243411ec8e6f03b5bd3683b39b605ebdd828234228bc7823815411b075ff44","ts":"2026-07-31T12:13:52.08028351Z"}
+{"level":"info","module":"runtime/global","msg":"Copying config sha256:47509d7f7c15a729686d9d5eccec66abd4b2495d9ae01f637f63e6375fe93f8b","ts":"2026-07-31T12:13:53.0693402Z"}
+{"level":"info","module":"runtime/global","msg":"Writing manifest to image destination","ts":"2026-07-31T12:13:53.084219973Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327ad410defb2d9675e83de6325afd32ceecb9cd7e46072e990ed20f","ts":"2026-07-31T12:13:55.043663164Z"}
+{"level":"warn","module":"runtime","msg":"[   59.659088] podman1: port 1(veth0) entered blocking state","ts":"2026-07-31T12:13:55.192757812Z"}
+{"level":"warn","module":"runtime","msg":"[   59.660155] podman1: port 1(veth0) entered disabled state","ts":"2026-07-31T12:13:55.193807396Z"}
+{"level":"warn","module":"runtime","msg":"[   59.661185] veth0: entered allmulticast mode","ts":"2026-07-31T12:13:55.194633209Z"}
+{"level":"warn","module":"runtime","msg":"[   59.662078] veth0: entered promiscuous mode","ts":"2026-07-31T12:13:55.19549874Z"}
+{"level":"warn","module":"runtime","msg":"[   59.663170] podman1: port 1(veth0) entered blocking state","ts":"2026-07-31T12:13:55.19686119Z"}
+{"level":"warn","module":"runtime","msg":"[   59.664253] podman1: port 1(veth0) entered forwarding state","ts":"2026-07-31T12:13:55.197967989Z"}
+{"level":"warn","module":"runtime","msg":"[   59.730163] podman2: port 1(veth1) entered blocking state","ts":"2026-07-31T12:13:55.263834433Z"}
+{"level":"warn","module":"runtime","msg":"[   59.731265] podman2: port 1(veth1) entered disabled state","ts":"2026-07-31T12:13:55.264941869Z"}
+{"level":"warn","module":"runtime","msg":"[   59.732353] veth1: entered allmulticast mode","ts":"2026-07-31T12:13:55.265823333Z"}
+{"level":"warn","module":"runtime","msg":"[   59.733252] veth1: entered promiscuous mode","ts":"2026-07-31T12:13:55.266673819Z"}
+{"level":"warn","module":"runtime","msg":"[   59.734253] podman2: port 1(veth1) entered blocking state","ts":"2026-07-31T12:13:55.267909083Z"}
+{"level":"warn","module":"runtime","msg":"[   59.735301] podman2: port 1(veth1) entered forwarding state","ts":"2026-07-31T12:13:55.268966487Z"}
+{"level":"warn","module":"runtime","msg":"containers_prometheus_1","ts":"2026-07-31T12:13:55.511810701Z"}
+{"level":"warn","module":"runtime","msg":"[   60.049674] podman2: port 2(veth2) entered blocking state","ts":"2026-07-31T12:13:55.58339485Z"}
+{"level":"warn","module":"runtime","msg":"[   60.051064] podman2: port 2(veth2) entered disabled state","ts":"2026-07-31T12:13:55.58486278Z"}
+{"level":"warn","module":"runtime","msg":"[   60.052485] veth2: entered allmulticast mode","ts":"2026-07-31T12:13:55.586114624Z"}
+{"level":"warn","module":"runtime","msg":"[   60.053986] veth2: entered promiscuous mode","ts":"2026-07-31T12:13:55.587531897Z"}
+{"level":"warn","module":"runtime","msg":"[   60.056178] podman2: port 2(veth2) entered blocking state","ts":"2026-07-31T12:13:55.589826096Z"}
+{"level":"warn","module":"runtime","msg":"[   60.057215] podman2: port 2(veth2) entered forwarding state","ts":"2026-07-31T12:13:55.590911556Z"}
+{"level":"warn","module":"runtime","msg":"containers_node-exporter_1","ts":"2026-07-31T12:13:55.717251102Z"}
+{"level":"info","module":"runtime/post_registration_init","msg":"everything is up and running","ts":"2026-07-31T12:13:53.908952048Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.241Z level=INFO source=main.go:1730 msg=\"updated GOGC\" old=100 new=75","ts":"2026-07-31T12:13:56.284391673Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.243Z level=INFO source=main.go:789 msg=\"Leaving GOMAXPROCS=1: CPU quota undefined\" component=automaxprocs","ts":"2026-07-31T12:13:56.287497588Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.244Z level=INFO source=memlimit.go:198 msg=\"GOMEMLIMIT is updated\" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=392911257 previous=9223372036854775807","ts":"2026-07-31T12:13:56.300028751Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.823Z level=INFO source=node_exporter.go:217 msg=\"Starting node_exporter\" version=\"(version=1.11.1, branch=HEAD, revision=0dd664dece3f8319f6bec5a221acd2c7ad13a23d)\"","ts":"2026-07-31T12:13:56.31300088Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.824Z level=INFO source=node_exporter.go:218 msg=\"Build context\" build_context=\"(go=go1.26.1, platform=linux/amd64, user=root@3d8697c83dd8, date=20260407-15:45:19, tags=unknown)\"","ts":"2026-07-31T12:13:56.321999597Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.824Z level=INFO source=filesystem_common.go:263 msg=\"Parsed flag --collector.filesystem.mount-points-exclude\" collector=filesystem flag=^/(dev|proc|run/credentials/.+|sys|var/lib/docker/.+|var/lib/containers/storage/.+)($|/)","ts":"2026-07-31T12:13:56.3333381Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.244Z level=INFO source=main.go:896 msg=\"Starting Prometheus Agent\" mode=agent version=\"(version=3.13.2, branch=HEAD, revision=bb5dff00cf8fdfbf5c65e0531aa835fa238a43a2)\"","ts":"2026-07-31T12:13:56.341996283Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.244Z level=INFO source=main.go:901 msg=\"operational information\" build_context=\"(go=go1.26.5, platform=linux/amd64, user=root@56a9973e8bdd, date=20260730-11:31:39, tags=netgo,builtinassets)\" host_details=\"(Linux 6.12.41-yocto-tiny #1 SMP PREEMPT Fri Aug  8 02:24:03 UTC 2025 x86_64 1a84b8c857c6 (none))\" fd_limits=\"(soft=1048576, hard=1048576)\" vm_limits=\"(soft=unlimited, hard=unlimited)\"","ts":"2026-07-31T12:13:56.350680855Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.824Z level=INFO source=filesystem_common.go:292 msg=\"Parsed flag --collector.filesystem.fs-types-exclude\" collector=filesystem flag=^(autofs|binfmt_misc|bpf|cgroup2?|configfs|debugfs|devpts|devtmpfs|fusectl|hugetlbfs|iso9660|mqueue|nsfs|overlay|proc|procfs|pstore|rpc_pipefs|securityfs|selinuxfs|squashfs|erofs|sysfs|tracefs)$","ts":"2026-07-31T12:13:56.362095653Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.825Z level=INFO source=diskstats_common.go:110 msg=\"Parsed flag --collector.diskstats.device-exclude\" collector=diskstats flag=^(z?ram|loop|fd|(h|s|v|xv)d[a-z]|nvme\\d+n\\d+p)\\d+$","ts":"2026-07-31T12:13:56.371057942Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.825Z level=ERROR source=diskstats_linux.go:255 msg=\"Failed to open directory, disabling udev device properties\" collector=diskstats path=/run/udev/data","ts":"2026-07-31T12:13:56.380036947Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:136 msg=\"Enabled collectors\"","ts":"2026-07-31T12:13:56.388154564Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=arp","ts":"2026-07-31T12:13:56.393057284Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=bcache","ts":"2026-07-31T12:13:56.397044969Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=bcachefs","ts":"2026-07-31T12:13:56.401033584Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=bonding","ts":"2026-07-31T12:13:56.405080671Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=btrfs","ts":"2026-07-31T12:13:56.409058528Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=conntrack","ts":"2026-07-31T12:13:56.414323291Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=cpu","ts":"2026-07-31T12:13:56.420956829Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=cpufreq","ts":"2026-07-31T12:13:56.423264714Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=diskstats","ts":"2026-07-31T12:13:56.427024722Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=dmi","ts":"2026-07-31T12:13:56.430006292Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=edac","ts":"2026-07-31T12:13:56.434045112Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=entropy","ts":"2026-07-31T12:13:56.439066821Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=fibrechannel","ts":"2026-07-31T12:13:56.44406171Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=filefd","ts":"2026-07-31T12:13:56.448042358Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=filesystem","ts":"2026-07-31T12:13:56.45204892Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=hwmon","ts":"2026-07-31T12:13:56.456043449Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=infiniband","ts":"2026-07-31T12:13:56.46105381Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=ipvs","ts":"2026-07-31T12:13:56.464280908Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=kernel_hung","ts":"2026-07-31T12:13:56.466655101Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=loadavg","ts":"2026-07-31T12:13:56.471020086Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=mdadm","ts":"2026-07-31T12:13:56.475008566Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=meminfo","ts":"2026-07-31T12:13:56.480042997Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=netclass","ts":"2026-07-31T12:13:56.483999197Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=netdev","ts":"2026-07-31T12:13:56.488005755Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=netstat","ts":"2026-07-31T12:13:56.492041031Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=nfs","ts":"2026-07-31T12:13:56.496028137Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=nfsd","ts":"2026-07-31T12:13:56.49998829Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=nvme","ts":"2026-07-31T12:13:56.503996049Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=os","ts":"2026-07-31T12:13:56.508005215Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=powersupplyclass","ts":"2026-07-31T12:13:56.512044327Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=pressure","ts":"2026-07-31T12:13:56.516996783Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=rapl","ts":"2026-07-31T12:13:56.520995733Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=schedstat","ts":"2026-07-31T12:13:56.525004016Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=selinux","ts":"2026-07-31T12:13:56.52901932Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=sockstat","ts":"2026-07-31T12:13:56.532994111Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=softnet","ts":"2026-07-31T12:13:56.536991759Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=stat","ts":"2026-07-31T12:13:56.540990668Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=tapestats","ts":"2026-07-31T12:13:56.546011658Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=textfile","ts":"2026-07-31T12:13:56.549999076Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=thermal_zone","ts":"2026-07-31T12:13:56.554007673Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=time","ts":"2026-07-31T12:13:56.557992417Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=timex","ts":"2026-07-31T12:13:56.562024317Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=udp_queues","ts":"2026-07-31T12:13:56.567015783Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=uname","ts":"2026-07-31T12:13:56.571003343Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=vmstat","ts":"2026-07-31T12:13:56.574985735Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=watchdog","ts":"2026-07-31T12:13:56.578987869Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=xfs","ts":"2026-07-31T12:13:56.582985497Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.826Z level=INFO source=node_exporter.go:142 msg=zfs","ts":"2026-07-31T12:13:56.586987484Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.852Z level=INFO source=tls_config.go:354 msg=\"Listening on\" address=[::]:9100","ts":"2026-07-31T12:13:56.591999265Z"}
+{"level":"warn","module":"runtime","msg":"64c0bc7f327a time=2026-07-31T12:13:53.852Z level=INFO source=tls_config.go:357 msg=\"TLS is disabled.\" http2=false address=[::]:9100","ts":"2026-07-31T12:13:56.597042185Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.738Z level=INFO source=web.go:727 msg=\"Start listening for connections\" component=web address=127.0.0.1:9090","ts":"2026-07-31T12:13:56.859057723Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.746Z level=INFO source=main.go:1524 msg=\"Starting WAL storage ...\"","ts":"2026-07-31T12:13:56.867789792Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.752Z level=INFO source=db.go:413 msg=\"replaying WAL, this may take a while\" dir=/prometheus/wal","ts":"2026-07-31T12:13:56.878818564Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.754Z level=INFO source=db.go:465 msg=\"WAL segment loaded\" segment=0 maxSegment=0","ts":"2026-07-31T12:13:56.888146326Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.754Z level=INFO source=main.go:1545 msg=EXT4_SUPER_MAGIC","ts":"2026-07-31T12:13:56.894962816Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.754Z level=INFO source=main.go:1548 msg=\"Agent WAL storage started\"","ts":"2026-07-31T12:13:56.902352029Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.754Z level=INFO source=main.go:1684 msg=\"Loading configuration file\" filename=/etc/prometheus/prometheus.yml","ts":"2026-07-31T12:13:56.911114584Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.759Z level=INFO source=watcher.go:259 msg=\"Starting WAL watcher\" component=remote remote_name=f67dd1 url=https://prometheus-prod-58-prod-eu-central-0.grafana.net/api/prom/push queue=f67dd1","ts":"2026-07-31T12:13:56.923375888Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.759Z level=INFO source=metadata_watcher.go:90 msg=\"Starting scraped metadata watcher\" component=remote remote_name=f67dd1 url=https://prometheus-prod-58-prod-eu-central-0.grafana.net/api/prom/push","ts":"2026-07-31T12:13:56.934483987Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.762Z level=INFO source=main.go:1723 msg=\"Completed loading of configuration file\" db_storage=964ns remote_storage=2.834886ms web_handler=359ns query_engine=294ns scrape=2.781098ms scrape_sd=71.118µs notify=1.956µs notify_sd=632ns rules=379ns tracing=6.606µs filename=/etc/prometheus/prometheus.yml totalDuration=8.580343ms","ts":"2026-07-31T12:13:56.949499865Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.762Z level=INFO source=main.go:1447 msg=\"Server is ready to receive web requests.\"","ts":"2026-07-31T12:13:56.954372962Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.767Z level=INFO source=tls_config.go:354 msg=\"Listening on\" component=web address=127.0.0.1:9090","ts":"2026-07-31T12:13:56.959701281Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.767Z level=INFO source=tls_config.go:357 msg=\"TLS is disabled.\" component=web http2=false address=127.0.0.1:9090","ts":"2026-07-31T12:13:56.965155085Z"}
+{"level":"warn","module":"runtime","msg":"1a84b8c857c6 time=2026-07-31T12:13:54.767Z level=INFO source=watcher.go:311 msg=\"Replaying WAL\" component=remote remote_name=f67dd1 url=https://prometheus-prod-58-prod-eu-central-0.grafana.net/api/prom/push queue=f67dd1","ts":"2026-07-31T12:13:56.972516528Z"}
+{"level":"info","module":"runtime/modules/rofl/app/registration","msg":"refreshed registration","result":"Simple(NullValue)","ts":"2026-07-31T12:14:02.927700279Z"}
