@@ -2,9 +2,9 @@ services:
   prometheus:
     image: "docker.io/prom/prometheus:latest"
     platform: linux/amd64
-    # TODO: Re-eval host vs bridge newtorking. For connect networking metrics
-    # we need host networking. Bridge networking would be cleaner though.
-    network_mode: host
+    networks:
+      - monitoring-egress
+      - monitoring-internal
     restart: unless-stopped
     entrypoint: ["/bin/sh", "-c"]
     command:
@@ -25,7 +25,7 @@ services:
 
           - job_name: node
             static_configs:
-              - targets: ["127.0.0.1:9100"]
+              - targets: ["node-exporter:9100"]
 
         remote_write:
           - url: "${GRAFANA_CLOUD_PROMETHEUS_REMOTE_WRITE_URL}"
@@ -45,15 +45,23 @@ services:
       - prometheus-data:/prometheus
 
   node-exporter:
-    image: "docker.io/prom/node-exporter:latest"
+    image: "docker.io/prom/node-exporter:v1.11.1"
     platform: linux/amd64
-    network_mode: host
+    networks:
+      - monitoring-internal
     restart: unless-stopped
     command:
-      - --web.listen-address=127.0.0.1:9100
+      - --path.procfs=/host/proc
+      - --path.rootfs=/rootfs
+      - --path.sysfs=/host/sys
+      - --collector.filesystem.mount-points-exclude=^/(sys|proc|dev|host|etc)($$|/)
     pid: host
     volumes:
-      - /storage/:/storage:ro,rslave
+      - /proc:/host/proc:ro
+      - /sys:/host/sys:ro
+      - /:/rootfs:ro
+    expose:
+      - 9100
 
 secrets:
   grafana_cloud_prometheus_remote_write_password:
@@ -61,3 +69,8 @@ secrets:
 
 volumes:
   prometheus-data:
+
+networks:
+  monitoring-egress:
+  monitoring-internal:
+    internal: true
