@@ -11,11 +11,6 @@ services:
       - |
         set -eu
 
-        if [ "${ENABLE_METRICS:-false}" != "true" ]; then
-          echo "ENABLE_METRICS is not true; monitoring disabled." >&2
-          exit 0
-        fi
-
         # Podman does not implement to-level inline config, so heredoc works around it.
         cat > /etc/prometheus/prometheus.yml << 'EOF'
         global:
@@ -32,10 +27,14 @@ services:
             static_configs:
               - targets: ["node-exporter:9100"]
 
+          - job_name: podman
+            static_configs:
+              - targets: ["podman-exporter:9882"]
+
         remote_write:
-          - url: "${PROMETHEUS_REMOTE_WRITE_URL}"
+          - url: "${PROMETHEUS_REMOTE_WRITE_URL:-}"
             basic_auth:
-              username: "${PROMETHEUS_REMOTE_WRITE_USERNAME}"
+              username: "${PROMETHEUS_REMOTE_WRITE_USERNAME:-}"
               password_file: /run/secrets/prometheus_remote_write_password
             queue_config:
               sample_age_limit: "${PROMETHEUS_REMOTE_WRITE_SAMPLE_AGE_LIMIT:-30m}"
@@ -55,6 +54,8 @@ services:
   node-exporter:
     image: "docker.io/prom/node-exporter:v1.11.1"
     platform: linux/amd64
+    profiles:
+      - metrics
     networks:
       - monitoring-internal
     restart: always
@@ -62,18 +63,71 @@ services:
       - --path.procfs=/host/proc
       - --path.rootfs=/rootfs
       - --path.sysfs=/host/sys
+      - --collector.filesystem.mount-points-include=^/storage$
     volumes:
       - /proc:/host/proc:ro
       - /sys:/host/sys:ro
-      - /storage:/rootfs/storage:ro
+      - node-exporter-storage-fs:/rootfs/storage:ro
     expose:
       - 9100
+
+  podman-exporter:
+    image: "quay.io/navidys/prometheus-podman-exporter:v1.21.0"
+    platform: linux/amd64
+    profiles:
+      - metrics
+    networks:
+      - monitoring-internal
+    restart: "no"
+    # The image defaults to an unprivileged user, but /run/podman.sock is
+    # srw------- root:root. Connecting to a Unix socket needs write permission
+    # on it, so anything other than root gets EACCES.
+    user: "0:0"
+    environment:
+      CONTAINER_HOST: unix:///run/podman.sock
+    command:
+      - --web.listen-address=:9882
+    volumes:
+      - /run/podman.sock:/run/podman.sock:ro
+    expose:
+      - 9882
+
+
+  load-generator:
+    image: "ghcr.io/colinianking/stress-ng:latest"
+    platform: linux/amd64
+    profiles:
+      - metrics
+    networks:
+      - monitoring-internal
+    restart: "no"
+    entrypoint:
+      - /bin/sh
+      - -c
+    command:
+      - |
+        # /load is a persistent volume and a fresh container reuses the same
+        # PIDs, so stress-ng rebuilds the identical temp dir name on every
+        # start. A dir left behind by a killed run therefore fails mkdir with
+        # EEXIST forever. Clear them first.
+        rm -rf /load/tmp-stress-ng-* || true
+
+        exec stress-ng \
+          --cpu 1 \
+          --vm 1 --vm-bytes 1G --vm-keep \
+          --hdd 1 --hdd-bytes 5G \
+          --temp-path /load \
+          --metrics-brief
+    volumes:
+      - load-generator-data:/load
 
 secrets:
   prometheus_remote_write_password:
     external: true
 
 volumes:
+  load-generator-data:
+  node-exporter-storage-fs:
   prometheus-data:
 
 networks:
